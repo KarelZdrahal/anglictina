@@ -1,6 +1,6 @@
 # Postup pro týdenní lekci (pro automatickou rutinu)
 
-Každý čtvrtek ráno se vytvoří další lekce (datum v sylabu = čtvrtek, kdy vzniká a studuje se). Lekce 1 = 12. 11. 2026, lekce 2 vzniká 19. 11. 2026.
+Každý čtvrtek ráno se vytvoří další lekce, ale jen pokud dnešek není dřív než next_generation_date v course/stav_kurzu.json (Karel může kurz posunout – 3. 12. 2026 se negenerovalo, L4 vzniká 10. 12. 2026). Datum lekce = den, kdy vzniká; od toho dne ji aplikace bere jako aktuální v opakování. Po vygenerování nastav next_generation_date na dnešek + 7 dní. Lekce 1 = 12. 11. 2026, lekce 2 = 19. 11., lekce 3 = 26. 11. 2026.
 
 1. Přečti `course/sylabus.json` (plán) a `course/stav_kurzu.json` (co už proběhlo, `notes_for_next`).
    Další lekce = `next_week`. Typ týdne (`lesson` / `review` / `test`) určuje obsah.
