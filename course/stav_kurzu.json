@@ -146,8 +146,8 @@
  "note": "Po vygenerování každé lekce sem přidej záznam: week, date, topic, grammar, vocab_core (seznam), vocab_extension (seznam), notes_for_next (co navázat, co zopakovat).",
  "last_generated_week": 3,
  "generation_day": "čtvrtek",
- "next_generation_date": "2026-12-10",
- "schedule_note": "12. 11. 2026 se nic negeneruje. L1 = 12. 11., L2 = 19. 11., L3 = 26. 11. 2026. 3. 12. 2026 se na Karlovu žádost (2. 12.) negeneruje (skluz), L4 vznikne až 10. 12. 2026 a další lekce pak každý čtvrtek. Rozhoduje next_generation_date; datum lekce = den, kdy vznikne.",
+ "next_generation_date": "2026-12-17",
+ "schedule_note": "12. 11. 2026 se nic negeneruje. L1 = 12. 11., L2 = 19. 11., L3 = 26. 11. 2026. 3. 12. 2026 se na Karlovu žádost (2. 12.) negeneruje (skluz), L4 vznikne až 10. 12. 2026 a další lekce pak každý čtvrtek. Rozhoduje next_generation_date; datum lekce = den, kdy vznikne. 10. 12. 2026 se na Karlovu žádost (9. 12.) také negeneruje; L4 vznikne nejdřív 17. 12. 2026.",
  "level_policy": "Od lekce 2: opakovací část B1 (krátká, ~12 min), rozšiřující část a nová slovíčka B1+ až B2. Aplikace: zásoba B1+/B2 (C1 volitelně). Rozhodnutí Karla 13. 11. 2026.",
  "notes_for_next": "Lekce 4 (Life stories): opakovací část krátce B1 (past simple vs past continuous); hlavní část B1+–B2 podle sylabu (past perfect simple a continuous; by the time, no sooner… than, as soon as). Slovní zásoba životní události (settle down, make a fresh start, come of age…). Zopakovat present perfect a It's the first time z L3 a cestovatelské výrazy při vyprávění. Žádná základní B1 slova jako nová. Další téma zásoby pack23 (ne komunikace, ne cestování)."
 }
