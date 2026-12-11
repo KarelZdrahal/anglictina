@@ -21,7 +21,9 @@ def export(src):
     d = json.load(open(src))
     lid = d['id']
     vocab = [dict(id=f"{lid}-{slug(v['en'])}", en=v['en'], cz=v['cz'], ipa=v['ipa'], ex=v['ex']) for v in d['vocab_core']]
-    vocab += [dict(id=f"{lid}-{slug(v['en'])}", en=v['en'], cz=v['cz'], ipa=v['ipa'], ex=v['ex'], ext=True) for v in d['vocab_ext']]
+    vocab += [dict(id=f"{lid}-{slug(v['en'])}", en=v['en'], cz=v['cz'], ipa=v['ipa'], ex=v['ex'], ext=True) for v in d.get('vocab_ext', [])]
+    # slovíčka na příští lekci se procvičují už v týdnu této lekce (Karel 11. 12. 2026)
+    vocab += [dict(id=f"{lid}-{slug(v['en'])}", en=v['en'], cz=v['cz'], ipa=v['ipa'], ex=v['ex'], ext=True) for v in d.get('vocab_next', [])]
     ex = []; n = 0
     def add(t, q, a, options=None):
         nonlocal n; n += 1

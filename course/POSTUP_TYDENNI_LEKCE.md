@@ -5,17 +5,21 @@ Každý čtvrtek ráno se vytvoří další lekce, ale jen pokud dnešek není d
 1. Přečti `course/sylabus.json` (plán) a `course/stav_kurzu.json` (co už proběhlo, `notes_for_next`).
    Další lekce = `next_week`. Typ týdne (`lesson` / `review` / `test`) určuje obsah.
 2. Napiš `lessons-src/lesson_XX.json` ve stejném formátu jako `lesson_01.json`.
-   **Úroveň (rozhodnutí Karla 13. 11. 2026):** opakovací část = B1, krátká; hlavní důraz na rozšiřování na úrovni B1+ až B2.
-   Nesmí to být příliš jednoduché pro absolventa B1, ale ani kurz B2.
+   **Úroveň (rozhodnutí Karla 13. 11. 2026):** opakovací část = B1; rozšiřování B1+ až B2, ne kurz B2.
+   **STRUKTURA OD LEKCE 4 (Karel 11. 12. 2026, platí přednostně):** méně nového učiva, víc opakování a procvičování B1.
+   Na lekci se NEZAČÍNÁ studiem slovíček. Nová slovní zásoba = nejvýš 10 položek a studuje se DOMA PŘEDEM:
+   uvádí se na KONCI lekce jako `vocab_next` („Příprava na lekci N+1“, tabulka en/výslovnost/česky/příklad),
+   aplikace je procvičuje už v týdnu před lekcí. `vocab_core` lekce N = slova z `vocab_next` lekce N−1 (doma připravená;
+   v lekci jen krátké zopakování v úvodu a pak je používat ve cvičeních); `vocab_ext` prázdné. Lekce 4 má výjimku:
+   její slovíčka (≤10) vyšla samostatně v pondělí 14. 12. 2026 (soubor `course/vocab_L04.json`) – použij je jako vocab_core.
    - struktura podle dokumentu „Struktura lekce angličtiny“, cca 60 min, aspoň 4 cvičení ve dvojici (`"pair": true`):
-     1) téma + slovní zásoba: základní ≈20 položek B1+/B2 (kolokace, frázová slovesa, ustálená spojení),
-        rozšiřující ≈10 položek B2; **žádná běžná B1 slova jako „nová“** (typu shy, lazy, ticket);
-     2) opakovací cvičení (≈12 min, úroveň B1): krátký přehled `review_b1` ze sylabu + 2–3 rychlá cvičení
-        (gramatika, slovní zásoba minulých lekcí);
-     3) rozšíření a rozvoj (≈35 min, B1+–B2): nová gramatika `grammar` se stručným přehledem, delší text
-        ke čtení (≈350–450 slov) a poslech (≈2–3 min, přirozené tempo), cvičení na novou gramatiku a slovní zásobu,
-        konverzace / diskuse ve dvojici;
-     4) slovíčka k zapamatování (výběr ≈20 nejdůležitějších B1+/B2 položek).
+     1) úvod (≈8 min): warm-up k tématu + krátká kontrola doma připravených slovíček (match / gap, ŽÁDNÁ velká tabulka);
+     2) opakování a procvičování B1 (≈25 min, hlavní část): přehled `review_b1` ze sylabu, 4–5 cvičení (gramatika
+        a slovní zásoba minulých lekcí, čtení nebo poslech na úrovni B1, mluvení ve dvojici);
+     3) rozšíření (≈22 min, B1+): jen jeden menší nový gramatický jev ze sylabu se stručným přehledem a 2–3 cvičeními,
+        kratší text (≈250–350 slov) a poslech (≈2 min), konverzace ve dvojici; nová slova jen ta připravená;
+     4) shrnutí (≈5 min) a na konci „Příprava na lekci N+1“: `vocab_next` ≤10 položek B1+/B2 k tématu příští lekce
+        (sylabus), žádná běžná B1 slova.
    - Slovíčka se nesmí opakovat s dřívějšími lekcemi (seznam ve `stav_kurzu.json`).
    - `extra_practice`: aspoň 20 dalších položek (choose / gap / order) pro aplikaci; asi 1/4 opakování B1, zbytek B1+–B2.
    - Opakovací týden: bez nové gramatiky, krátké B1 opakování + upevnění rozšiřujících struktur bloku.

@@ -70,7 +70,7 @@ def student(b):
     if t == 'discussion':
         return h3(b) + "<ol>" + "".join(f"<li>{e(q)}</li>" for q in b['items']) + "</ol>"
     if t == 'vocab_table':
-        return h3(b) + vocab_rows(d['vocab_core'] if b['which']=='core' else d['vocab_ext'], check=b['which']=='core')
+        return h3(b) + vocab_rows(d['vocab_core'] if b['which']=='core' else d.get('vocab_ext', []), check=b['which']=='core')
     if t == 'match':
         l = "<ol>" + "".join(f"<li>{e(x)}</li>" for x in b['left']) + "</ol>"
         r = "<ol type='a'>" + "".join(f"<li>{e(x)}</li>" for x in b['right']) + "</ol>"
@@ -109,7 +109,7 @@ def student(b):
     if t == 'memory':
         return h3(b)
     if t == 'memory_list':
-        allv = d['vocab_core'] + d['vocab_ext']; half = (len(allv)+1)//2
+        allv = d['vocab_core'] + d.get('vocab_ext', []); half = (len(allv)+1)//2
         def col(items): return "<table class='v' style='font-size:8.3pt'>" + "".join(f"<tr><td class='ck'>☐</td><td><b>{e(v['en'])}</b></td><td class='ipa'>/{e(v['ipa'])}/</td><td>{e(v['cz'])}</td></tr>" for v in items) + "</table>"
         return f"<div class='cols' style='gap:10px'><div>{col(allv[:half])}</div><div>{col(allv[half:])}</div></div>"
     return ''
@@ -149,6 +149,13 @@ for p in d['parts']:
     for b in p['blocks']:
         long = b['type'] in ('vocab_table','memory_list','reading')
         s += f"<div class='block{' long' if long else ''}'>{student(b)}</div>"
+# slovíčka na příští lekci – studují se doma během týdne (Karel 11. 12. 2026), nejvýš 10
+if d.get('vocab_next'):
+    assert len(d['vocab_next']) <= 10, 'vocab_next: nejvýš 10 slov'
+    s += (f"<h2 class='part'>Příprava na lekci {N+1} · Vocabulary for next lesson<span>doma</span></h2>"
+          f"<div class='block long'><p class='instr'>Naučte se tato slova doma do příští lekce (procvičuje je i aplikace). "
+          f"Na začátku lekce {N+1} je krátce zopakujeme a pak je budeme používat.</p>{vocab_rows(d['vocab_next'])}</div>")
+    k += f"<h2 class='part'>Slovíčka na lekci {N+1}</h2><p>" + ", ".join(e(v['en']) for v in d['vocab_next']) + "</p>"
 k += f"<h2 class='part'>Navázání na další lekci</h2><p>{e(d['next_links'])}</p>"
 s += f"<div class='foot'>Poslech: {tag}_poslech.mp3 · Klíč: {tag}_klic.pdf · Slovíčka procvičuj denně v aplikaci.</div>"
 
