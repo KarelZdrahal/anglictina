@@ -863,5 +863,67 @@
    "q": "we've / spent / euros / two / hundred",
    "a": "We've spent two hundred euros."
   }
+ ],
+ "vocab_next": [
+  {
+   "en": "make a fresh start",
+   "ipa": "meɪk ə freʃ stɑːt",
+   "cz": "začít znovu, začít s čistým štítem",
+   "ex": "After the divorce she moved to Brno to make a fresh start."
+  },
+  {
+   "en": "come of age",
+   "ipa": "kʌm əv eɪdʒ",
+   "cz": "dospět, dosáhnout plnoletosti",
+   "ex": "In many countries you come of age at eighteen."
+  },
+  {
+   "en": "a turning point",
+   "ipa": "ə ˈtɜːnɪŋ pɔɪnt",
+   "cz": "zlom, zlomový okamžik",
+   "ex": "Losing his job was a turning point in his life."
+  },
+  {
+   "en": "a milestone",
+   "ipa": "ə ˈmaɪlstəʊn",
+   "cz": "milník",
+   "ex": "Getting my first job was an important milestone."
+  },
+  {
+   "en": "start a family",
+   "ipa": "stɑːt ə ˈfæməli",
+   "cz": "založit rodinu",
+   "ex": "They want to buy a house before they start a family."
+  },
+  {
+   "en": "leave home",
+   "ipa": "liːv həʊm",
+   "cz": "odejít z domova (osamostatnit se)",
+   "ex": "I left home when I was nineteen and moved to Prague."
+  },
+  {
+   "en": "look back on",
+   "ipa": "lʊk bæk ɒn",
+   "cz": "ohlédnout se za, vzpomínat na",
+   "ex": "When I look back on my school days, I feel lucky."
+  },
+  {
+   "en": "an upbringing",
+   "ipa": "ən ˈʌpbrɪŋɪŋ",
+   "cz": "výchova (v dětství)",
+   "ex": "She had a strict upbringing in a small village."
+  },
+  {
+   "en": "move on",
+   "ipa": "muːv ɒn",
+   "cz": "jít dál, posunout se (v životě)",
+   "ex": "It was a hard year, but it's time to move on."
+  },
+  {
+   "en": "go through a hard time",
+   "ipa": "ɡəʊ θruː ə hɑːd taɪm",
+   "cz": "procházet těžkým obdobím",
+   "ex": "He went through a hard time after his father died."
+  }
  ]
 }

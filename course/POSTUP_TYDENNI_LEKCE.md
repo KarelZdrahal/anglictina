@@ -11,7 +11,7 @@ Každý čtvrtek ráno se vytvoří další lekce, ale jen pokud dnešek není d
    uvádí se na KONCI lekce jako `vocab_next` („Příprava na lekci N+1“, tabulka en/výslovnost/česky/příklad),
    aplikace je procvičuje už v týdnu před lekcí. `vocab_core` lekce N = slova z `vocab_next` lekce N−1 (doma připravená;
    v lekci jen krátké zopakování v úvodu a pak je používat ve cvičeních); `vocab_ext` prázdné. Lekce 4 má výjimku:
-   její slovíčka (≤10) vyšla samostatně v pondělí 14. 12. 2026 (soubor `course/vocab_L04.json`) – použij je jako vocab_core.
+   její slovíčka (≤10) vyšla samostatně v pondělí 14. 12. 2026 (soubor `course/vocab_L04.json`) – použij je jako vocab_core. Jsou už i v aplikaci (vocab_next lekce 3). V lekci 4 nezapomeň na `vocab_next` pro lekci 5.
    - struktura podle dokumentu „Struktura lekce angličtiny“, cca 60 min, aspoň 4 cvičení ve dvojici (`"pair": true`):
      1) úvod (≈8 min): warm-up k tématu + krátká kontrola doma připravených slovíček (match / gap, ŽÁDNÁ velká tabulka);
      2) opakování a procvičování B1 (≈25 min, hlavní část): přehled `review_b1` ze sylabu, 4–5 cvičení (gramatika

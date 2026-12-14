@@ -243,6 +243,86 @@
    "ipa": "ə stəʊnz θrəʊ frəm",
    "ex": "Our hotel was a stone's throw from the beach.",
    "ext": true
+  },
+  {
+   "id": "L03-make-a-fresh-start",
+   "en": "make a fresh start",
+   "cz": "začít znovu, začít s čistým štítem",
+   "ipa": "meɪk ə freʃ stɑːt",
+   "ex": "After the divorce she moved to Brno to make a fresh start.",
+   "ext": true
+  },
+  {
+   "id": "L03-come-of-age",
+   "en": "come of age",
+   "cz": "dospět, dosáhnout plnoletosti",
+   "ipa": "kʌm əv eɪdʒ",
+   "ex": "In many countries you come of age at eighteen.",
+   "ext": true
+  },
+  {
+   "id": "L03-a-turning-point",
+   "en": "a turning point",
+   "cz": "zlom, zlomový okamžik",
+   "ipa": "ə ˈtɜːnɪŋ pɔɪnt",
+   "ex": "Losing his job was a turning point in his life.",
+   "ext": true
+  },
+  {
+   "id": "L03-a-milestone",
+   "en": "a milestone",
+   "cz": "milník",
+   "ipa": "ə ˈmaɪlstəʊn",
+   "ex": "Getting my first job was an important milestone.",
+   "ext": true
+  },
+  {
+   "id": "L03-start-a-family",
+   "en": "start a family",
+   "cz": "založit rodinu",
+   "ipa": "stɑːt ə ˈfæməli",
+   "ex": "They want to buy a house before they start a family.",
+   "ext": true
+  },
+  {
+   "id": "L03-leave-home",
+   "en": "leave home",
+   "cz": "odejít z domova (osamostatnit se)",
+   "ipa": "liːv həʊm",
+   "ex": "I left home when I was nineteen and moved to Prague.",
+   "ext": true
+  },
+  {
+   "id": "L03-look-back-on",
+   "en": "look back on",
+   "cz": "ohlédnout se za, vzpomínat na",
+   "ipa": "lʊk bæk ɒn",
+   "ex": "When I look back on my school days, I feel lucky.",
+   "ext": true
+  },
+  {
+   "id": "L03-an-upbringing",
+   "en": "an upbringing",
+   "cz": "výchova (v dětství)",
+   "ipa": "ən ˈʌpbrɪŋɪŋ",
+   "ex": "She had a strict upbringing in a small village.",
+   "ext": true
+  },
+  {
+   "id": "L03-move-on",
+   "en": "move on",
+   "cz": "jít dál, posunout se (v životě)",
+   "ipa": "muːv ɒn",
+   "ex": "It was a hard year, but it's time to move on.",
+   "ext": true
+  },
+  {
+   "id": "L03-go-through-a-hard-time",
+   "en": "go through a hard time",
+   "cz": "procházet těžkým obdobím",
+   "ipa": "ɡəʊ θruː ə hɑːd taɪm",
+   "ex": "He went through a hard time after his father died.",
+   "ext": true
   }
  ],
  "exercises": [

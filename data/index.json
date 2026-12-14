@@ -1,5 +1,5 @@
 {
- "version": 20,
+ "version": 21,
  "lessons": [
   {
    "file": "lessons/L01.json",
@@ -19,8 +19,8 @@
   },
   {
    "file": "lessons/L03.json",
-   "v": 3,
-   "h": "5cdecd3e87ff",
+   "v": 4,
+   "h": "e522f448e390",
    "id": "L03",
    "week": 3,
    "title": "Travel experiences"
