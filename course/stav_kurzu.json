@@ -1,7 +1,7 @@
 {
  "course": "Roční kurz angličtiny B1 → B1+",
- "last_completed_week": 3,
- "next_week": 4,
+ "last_completed_week": 4,
+ "next_week": 5,
  "lessons": [
   {
    "week": 1,
@@ -141,13 +141,46 @@
    ],
    "app": "procvičování L03-a…f: 503 úloh (6 článků, 14 poslechů) + 66 úloh z lekce; nové téma zásoby pack22 Language & communication (50 položek)",
    "notes_for_next": "Lekce 4 (Life stories) naváže: krátké opakování B1 past simple vs past continuous; nové past perfect simple a continuous, by the time, as soon as, no sooner… than. Při vyprávění životních příběhů zopakovat present perfect (zkušenosti) a slovíčka z cestování (a once-in-a-lifetime trip, catch the travel bug)."
+  },
+  {
+   "week": 4,
+   "date": "2026-12-17",
+   "status": "vygenerováno automaticky 17. 12. 2026 (první lekce v nové struktuře), studuje se od čtvrtka 17. 12. 2026",
+   "topic": "Life stories",
+   "grammar": "Opakování B1 (hlavní část): past simple vs past continuous. Nové (menší): past perfect, by the time, as soon as",
+   "vocab_core": [
+    "make a fresh start",
+    "come of age",
+    "a turning point",
+    "a milestone",
+    "start a family",
+    "leave home",
+    "look back on",
+    "an upbringing",
+    "move on",
+    "go through a hard time"
+   ],
+   "vocab_ext": [],
+   "vocab_next": [
+    "grow out of",
+    "bring back memories",
+    "the good old days",
+    "a thing of the past",
+    "change beyond recognition",
+    "keep up with the times",
+    "feel nostalgic about",
+    "back in the day",
+    "look like a different place"
+   ],
+   "app": "procvičování L04-a…f: 493 úloh (6 článků, 14 poslechů) + 61 úloh z lekce; slovíčka L5 (vocab_next) už v aplikaci; nové téma zásoby pack23 Decisions & problem-solving (50 položek)",
+   "notes_for_next": "Lekce 5 (Then and now): vocab_core = vocab_next z L4 (grow out of, bring back memories, the good old days…). Hlavní část opakování B1: used to / would (L2) a past simple. Nové menší: be / get used to; no longer, any more. Zopakovat past perfect a slovíčka L4 ve vyprávění. Na konci vocab_next ≤10 pro L6 podle sylabu."
   }
  ],
  "note": "Po vygenerování každé lekce sem přidej záznam: week, date, topic, grammar, vocab_core (seznam), vocab_extension (seznam), notes_for_next (co navázat, co zopakovat).",
- "last_generated_week": 3,
+ "last_generated_week": 4,
  "generation_day": "čtvrtek",
- "next_generation_date": "2026-12-17",
+ "next_generation_date": "2026-12-24",
  "schedule_note": "12. 11. 2026 se nic negeneruje. L1 = 12. 11., L2 = 19. 11., L3 = 26. 11. 2026. 3. 12. 2026 se na Karlovu žádost (2. 12.) negeneruje (skluz), L4 vznikne až 10. 12. 2026 a další lekce pak každý čtvrtek. Rozhoduje next_generation_date; datum lekce = den, kdy vznikne. 10. 12. 2026 se na Karlovu žádost (9. 12.) také negeneruje; L4 vznikne nejdřív 17. 12. 2026.",
  "level_policy": "Od lekce 2: opakovací část B1 (krátká, ~12 min), rozšiřující část a nová slovíčka B1+ až B2. Aplikace: zásoba B1+/B2 (C1 volitelně). Rozhodnutí Karla 13. 11. 2026.",
- "notes_for_next": "Lekce 4 (Life stories): opakovací část krátce B1 (past simple vs past continuous); hlavní část B1+–B2 podle sylabu (past perfect simple a continuous; by the time, no sooner… than, as soon as). Slovní zásoba životní události (settle down, make a fresh start, come of age…). Zopakovat present perfect a It's the first time z L3 a cestovatelské výrazy při vyprávění. Žádná základní B1 slova jako nová. Další téma zásoby pack23 (ne komunikace, ne cestování)."
+ "notes_for_next": "Lekce 5 (Then and now) – NOVÁ STRUKTURA (POSTUP krok 2): žádná tabulka slovíček na začátku, vocab_core = vocab_next z lekce 4, víc opakování B1 (used to, would, past simple), nově jen be / get used to a no longer / any more, na konci vocab_next ≤10 pro lekci 6. Další téma zásoby pack24 (ne rozhodování, komunikace, cestování). Pozor: 24. 12. je Štědrý den – pokud Karel neřekne jinak, generovat podle next_generation_date."
 }

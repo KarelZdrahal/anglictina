@@ -1,0 +1,615 @@
+{
+"id": "L04-b_perfect",
+"lesson": "L04",
+"topic": "Past perfect and time linkers",
+"topic_cz": "Předminulý čas a časové spojky",
+"level": "B1",
+"exercises": [
+{
+"id": "L04-b_perfect-001",
+"type": "choose",
+"q": "When we got to the cinema, the film ___ (had already started/already starts).",
+"a": "had already started"
+},
+{
+"id": "L04-b_perfect-002",
+"type": "choose",
+"q": "By the time I arrived, everyone ___ (had gone/goes) home.",
+"a": "had gone"
+},
+{
+"id": "L04-b_perfect-003",
+"type": "choose",
+"q": "She was nervous because she ___ (had never flown/never flies) before.",
+"a": "had never flown"
+},
+{
+"id": "L04-b_perfect-004",
+"type": "choose",
+"q": "I didn't recognise him because he ___ (had changed/has changed) so much.",
+"a": "had changed"
+},
+{
+"id": "L04-b_perfect-005",
+"type": "choose",
+"q": "We were hungry because we ___ (hadn't eaten/don't eat) all day.",
+"a": "hadn't eaten"
+},
+{
+"id": "L04-b_perfect-006",
+"type": "choose",
+"q": "By the time she was thirty, she ___ (had lived/has lived) in five countries.",
+"a": "had lived"
+},
+{
+"id": "L04-b_perfect-007",
+"type": "choose",
+"q": "When I phoned, he ___ (had just left/just leaves).",
+"a": "had just left"
+},
+{
+"id": "L04-b_perfect-008",
+"type": "choose",
+"q": "The streets were wet because it ___ (had rained/has rained) all night.",
+"a": "had rained"
+},
+{
+"id": "L04-b_perfect-009",
+"type": "choose",
+"q": "I was tired because I ___ (had worked/have worked) a twelve-hour shift.",
+"a": "had worked"
+},
+{
+"id": "L04-b_perfect-010",
+"type": "choose",
+"q": "They sold the house that they ___ (had built/have built) together.",
+"a": "had built"
+},
+{
+"id": "L04-b_perfect-011",
+"type": "choose",
+"q": "By the time the police arrived, the thieves ___ (had escaped/escape).",
+"a": "had escaped"
+},
+{
+"id": "L04-b_perfect-012",
+"type": "choose",
+"q": "I ___ (had never seen/have never seen) the sea until I was twelve.",
+"a": "had never seen"
+},
+{
+"id": "L04-b_perfect-013",
+"type": "choose",
+"q": "When I met Pavel, he ___ (had already started/already starts) a family.",
+"a": "had already started"
+},
+{
+"id": "L04-b_perfect-014",
+"type": "choose",
+"q": "She couldn't pay because she ___ (had lost/has lost) her wallet.",
+"a": "had lost"
+},
+{
+"id": "L04-b_perfect-015",
+"type": "choose",
+"q": "He told me that he ___ (had moved/has moved) to Ostrava the year before.",
+"a": "had moved"
+},
+{
+"id": "L04-b_perfect-016",
+"type": "choose",
+"q": "We were late because we ___ (had missed/have missed) the bus.",
+"a": "had missed"
+},
+{
+"id": "L04-b_perfect-017",
+"type": "choose",
+"q": "By the time I got to the shop, it ___ (had closed/closes).",
+"a": "had closed"
+},
+{
+"id": "L04-b_perfect-018",
+"type": "choose",
+"q": "She was happy because she ___ (had passed/has passed) all her exams.",
+"a": "had passed"
+},
+{
+"id": "L04-b_perfect-019",
+"type": "choose",
+"q": "___ (Had you ever been/Have you ever been) abroad before you moved to Ireland?",
+"a": "Had you ever been"
+},
+{
+"id": "L04-b_perfect-020",
+"type": "choose",
+"q": "The garden looked beautiful because my dad ___ (had planted/has planted) new flowers.",
+"a": "had planted"
+},
+{
+"id": "L04-b_perfect-021",
+"type": "choose",
+"q": "As soon as she ___ (heard/had been hearing) the news, she called her mum.",
+"a": "heard"
+},
+{
+"id": "L04-b_perfect-022",
+"type": "choose",
+"q": "As soon as I ___ (got/am getting) home, I took a hot shower.",
+"a": "got"
+},
+{
+"id": "L04-b_perfect-023",
+"type": "choose",
+"q": "As soon as they ___ (finished/finishing) university, they got married.",
+"a": "finished"
+},
+{
+"id": "L04-b_perfect-024",
+"type": "choose",
+"q": "As soon as the film ended, we ___ (went/had gone) home.",
+"a": "went"
+},
+{
+"id": "L04-b_perfect-025",
+"type": "choose",
+"q": "As soon as he ___ (saw/had been seeing) her, he fell in love.",
+"a": "saw"
+},
+{
+"id": "L04-b_perfect-026",
+"type": "choose",
+"q": "___ (By the time/As long) we got there, the party was over.",
+"a": "By the time"
+},
+{
+"id": "L04-b_perfect-027",
+"type": "choose",
+"q": "___ (As soon as/As far as) I opened the door, the dog ran out.",
+"a": "As soon as"
+},
+{
+"id": "L04-b_perfect-028",
+"type": "choose",
+"q": "I had finished my homework ___ (before/until) my parents came home.",
+"a": "before"
+},
+{
+"id": "L04-b_perfect-029",
+"type": "choose",
+"q": "___ (After/Until) she had left school, she worked in a shop.",
+"a": "After"
+},
+{
+"id": "L04-b_perfect-030",
+"type": "choose",
+"q": "By the time I was eighteen, I ___ (had left/leave) home.",
+"a": "had left"
+},
+{
+"id": "L04-b_perfect-031",
+"type": "choose",
+"q": "When I arrived, she ___ (had left/has left), so I didn't see her.",
+"a": "had left"
+},
+{
+"id": "L04-b_perfect-032",
+"type": "choose",
+"q": "I didn't want to see the film because I ___ (had already seen/already see) it.",
+"a": "had already seen"
+},
+{
+"id": "L04-b_perfect-033",
+"type": "choose",
+"q": "They ___ (had been/have been) married for ten years when they had their first child.",
+"a": "had been"
+},
+{
+"id": "L04-b_perfect-034",
+"type": "choose",
+"q": "He was out of breath because he ___ (had been running/has been running).",
+"a": "had been running"
+},
+{
+"id": "L04-b_perfect-035",
+"type": "choose",
+"q": "My eyes were tired because I ___ (had been reading/have been reading) for hours.",
+"a": "had been reading"
+},
+{
+"id": "L04-b_perfect-036",
+"type": "choose",
+"q": "She didn't come to the party because she ___ (hadn't been invited/hasn't been invited).",
+"a": "hadn't been invited"
+},
+{
+"id": "L04-b_perfect-037",
+"type": "choose",
+"q": "We ___ (had hardly sat/have hardly sat) down when the phone rang.",
+"a": "had hardly sat"
+},
+{
+"id": "L04-b_perfect-038",
+"type": "choose",
+"q": "I realised that I ___ (had left/have left) my keys in the office.",
+"a": "had left"
+},
+{
+"id": "L04-b_perfect-039",
+"type": "choose",
+"q": "It was the first time I ___ (had driven/have driven) on the left.",
+"a": "had driven"
+},
+{
+"id": "L04-b_perfect-040",
+"type": "choose",
+"q": "He looked back on everything he ___ (had achieved/has achieved).",
+"a": "had achieved"
+},
+{
+"id": "L04-b_perfect-041",
+"type": "choose",
+"q": "When she came of age, she ___ (had already lived/already lives) abroad for a year.",
+"a": "had already lived"
+},
+{
+"id": "L04-b_perfect-042",
+"type": "error",
+"q": "When we arrived, the film already started.",
+"a": "When we arrived, the film had already started."
+},
+{
+"id": "L04-b_perfect-043",
+"type": "error",
+"q": "By the time I got home, my wife has gone to bed.",
+"a": "By the time I got home, my wife had gone to bed."
+},
+{
+"id": "L04-b_perfect-044",
+"type": "error",
+"q": "I was hungry because I didn't eat anything since breakfast.",
+"a": "I was hungry because I hadn't eaten anything since breakfast. | I was hungry because I had not eaten anything since breakfast."
+},
+{
+"id": "L04-b_perfect-045",
+"type": "error",
+"q": "She had never flew before her trip to Japan.",
+"a": "She had never flown before her trip to Japan."
+},
+{
+"id": "L04-b_perfect-046",
+"type": "error",
+"q": "As soon as I had been getting home, I went to bed.",
+"a": "As soon as I got home, I went to bed. | As soon as I had got home, I went to bed."
+},
+{
+"id": "L04-b_perfect-047",
+"type": "error",
+"q": "By the time we had arrived, the shop closed.",
+"a": "By the time we arrived, the shop had closed."
+},
+{
+"id": "L04-b_perfect-048",
+"type": "error",
+"q": "He told me he has lost his job the week before.",
+"a": "He told me he had lost his job the week before."
+},
+{
+"id": "L04-b_perfect-049",
+"type": "error",
+"q": "I didn't recognise her because she has changed a lot.",
+"a": "I didn't recognise her because she had changed a lot."
+},
+{
+"id": "L04-b_perfect-050",
+"type": "error",
+"q": "We had went to bed when the phone rang.",
+"a": "We had gone to bed when the phone rang."
+},
+{
+"id": "L04-b_perfect-051",
+"type": "error",
+"q": "They hadn't saw each other for twenty years.",
+"a": "They hadn't seen each other for twenty years. | They had not seen each other for twenty years."
+},
+{
+"id": "L04-b_perfect-052",
+"type": "error",
+"q": "When I met him, he already finished university.",
+"a": "When I met him, he had already finished university."
+},
+{
+"id": "L04-b_perfect-053",
+"type": "error",
+"q": "I was walking home when I was meeting an old friend.",
+"a": "I was walking home when I met an old friend."
+},
+{
+"id": "L04-b_perfect-054",
+"type": "error",
+"q": "While I was cooking, the phone was ringing.",
+"a": "While I was cooking, the phone rang."
+},
+{
+"id": "L04-b_perfect-055",
+"type": "error",
+"q": "She was knowing the answer, but she didn't say anything.",
+"a": "She knew the answer, but she didn't say anything."
+},
+{
+"id": "L04-b_perfect-056",
+"type": "error",
+"q": "When I was a child, I was having a dog called Rex.",
+"a": "When I was a child, I had a dog called Rex."
+},
+{
+"id": "L04-b_perfect-057",
+"type": "error",
+"q": "I was meeting my husband in 2010.",
+"a": "I met my husband in 2010."
+},
+{
+"id": "L04-b_perfect-058",
+"type": "error",
+"q": "What did you do when I called you last night?",
+"a": "What were you doing when I called you last night?"
+},
+{
+"id": "L04-b_perfect-059",
+"type": "error",
+"q": "While I walked home, it started to rain.",
+"a": "While I was walking home, it started to rain."
+},
+{
+"id": "L04-b_perfect-060",
+"type": "error",
+"q": "They were getting married in 2015 and moved to Brno.",
+"a": "They got married in 2015 and moved to Brno."
+},
+{
+"id": "L04-b_perfect-061",
+"type": "error",
+"q": "Did you went to university?",
+"a": "Did you go to university?"
+},
+{
+"id": "L04-b_perfect-062",
+"type": "error",
+"q": "She didn't wanted to leave home.",
+"a": "She didn't want to leave home."
+},
+{
+"id": "L04-b_perfect-063",
+"type": "error",
+"q": "Where did you grew up?",
+"a": "Where did you grow up?"
+},
+{
+"id": "L04-b_perfect-064",
+"type": "error",
+"q": "I leaved home when I was nineteen.",
+"a": "I left home when I was nineteen."
+},
+{
+"id": "L04-b_perfect-065",
+"type": "error",
+"q": "We was watching TV when the lights went out.",
+"a": "We were watching TV when the lights went out."
+},
+{
+"id": "L04-b_perfect-066",
+"type": "error",
+"q": "He were sleeping when the alarm went off.",
+"a": "He was sleeping when the alarm went off."
+},
+{
+"id": "L04-b_perfect-067",
+"type": "error",
+"q": "My parents meeted at a dance.",
+"a": "My parents met at a dance."
+},
+{
+"id": "L04-b_perfect-068",
+"type": "error",
+"q": "I fell asleep while the film.",
+"a": "I fell asleep during the film."
+},
+{
+"id": "L04-b_perfect-069",
+"type": "error",
+"q": "He hurt his leg during he was playing football.",
+"a": "He hurt his leg while he was playing football."
+},
+{
+"id": "L04-b_perfect-070",
+"type": "error",
+"q": "She come of age in 2001.",
+"a": "She came of age in 2001."
+},
+{
+"id": "L04-b_perfect-071",
+"type": "error",
+"q": "When I look back of my childhood, I feel happy.",
+"a": "When I look back on my childhood, I feel happy."
+},
+{
+"id": "L04-b_perfect-072",
+"type": "order",
+"q": "had / the / film / started / already",
+"a": "The film had already started."
+},
+{
+"id": "L04-b_perfect-073",
+"type": "order",
+"q": "she / had / never / flown / before",
+"a": "She had never flown before."
+},
+{
+"id": "L04-b_perfect-074",
+"type": "order",
+"q": "we / hadn't / eaten / all / day",
+"a": "We hadn't eaten all day."
+},
+{
+"id": "L04-b_perfect-075",
+"type": "order",
+"q": "everyone / had / left",
+"a": "Everyone had left."
+},
+{
+"id": "L04-b_perfect-076",
+"type": "order",
+"q": "they / had / gone / home",
+"a": "They had gone home."
+},
+{
+"id": "L04-b_perfect-077",
+"type": "order",
+"q": "he / had / lost / his / wallet",
+"a": "He had lost his wallet."
+},
+{
+"id": "L04-b_perfect-078",
+"type": "order",
+"q": "I / was / reading / a / book",
+"a": "I was reading a book."
+},
+{
+"id": "L04-b_perfect-079",
+"type": "order",
+"q": "we / were / having / dinner",
+"a": "We were having dinner."
+},
+{
+"id": "L04-b_perfect-080",
+"type": "order",
+"q": "was / she / sleeping",
+"a": "Was she sleeping?"
+},
+{
+"id": "L04-b_perfect-081",
+"type": "order",
+"q": "where / did / your / parents / meet",
+"a": "Where did your parents meet?"
+},
+{
+"id": "L04-b_perfect-082",
+"type": "order",
+"q": "when / did / you / leave / home",
+"a": "When did you leave home?"
+},
+{
+"id": "L04-b_perfect-083",
+"type": "order",
+"q": "where / did / you / grow / up",
+"a": "Where did you grow up?"
+},
+{
+"id": "L04-b_perfect-084",
+"type": "order",
+"q": "what / were / you / doing / at / midnight",
+"a": "What were you doing at midnight?"
+},
+{
+"id": "L04-b_perfect-085",
+"type": "order",
+"q": "it / was / raining / outside",
+"a": "It was raining outside."
+},
+{
+"id": "L04-b_perfect-086",
+"type": "order",
+"q": "they / started / a / family / young",
+"a": "They started a family young."
+},
+{
+"id": "L04-b_perfect-087",
+"type": "order",
+"q": "she / went / through / a / hard / time",
+"a": "She went through a hard time."
+},
+{
+"id": "L04-b_perfect-088",
+"type": "order",
+"q": "it / was / a / turning / point",
+"a": "It was a turning point."
+},
+{
+"id": "L04-b_perfect-089",
+"type": "order",
+"q": "he / made / a / fresh / start / abroad",
+"a": "He made a fresh start abroad."
+},
+{
+"id": "L04-b_perfect-090",
+"type": "order",
+"q": "I / often / look / back / on / those / days",
+"a": "I often look back on those days."
+},
+{
+"id": "L04-b_perfect-091",
+"type": "order",
+"q": "it's / time / to / move / on",
+"a": "It's time to move on."
+},
+{
+"id": "L04-b_perfect-092",
+"type": "order",
+"q": "she / had / a / strict / upbringing",
+"a": "She had a strict upbringing."
+},
+{
+"id": "L04-b_perfect-093",
+"type": "order",
+"q": "she / has / come / of / age",
+"a": "She has come of age."
+},
+{
+"id": "L04-b_perfect-094",
+"type": "order",
+"q": "did / you / enjoy / school",
+"a": "Did you enjoy school?"
+},
+{
+"id": "L04-b_perfect-095",
+"type": "order",
+"q": "I / didn't / know / him / then",
+"a": "I didn't know him then."
+},
+{
+"id": "L04-b_perfect-096",
+"type": "order",
+"q": "the / sun / was / shining",
+"a": "The sun was shining."
+},
+{
+"id": "L04-b_perfect-097",
+"type": "order",
+"q": "who / were / you / talking / to",
+"a": "Who were you talking to?"
+},
+{
+"id": "L04-b_perfect-098",
+"type": "order",
+"q": "had / you / met / her / before",
+"a": "Had you met her before?"
+},
+{
+"id": "L04-b_perfect-099",
+"type": "order",
+"q": "the / shop / had / closed",
+"a": "The shop had closed."
+},
+{
+"id": "L04-b_perfect-100",
+"type": "order",
+"q": "she / was / born / in / Brno",
+"a": "She was born in Brno."
+},
+{
+"id": "L04-b_perfect-101",
+"type": "order",
+"q": "I / didn't / go / to / university",
+"a": "I didn't go to university."
+}
+]
+}

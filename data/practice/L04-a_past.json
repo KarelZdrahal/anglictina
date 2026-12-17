@@ -1,0 +1,1023 @@
+{
+"id": "L04-a_past",
+"lesson": "L04",
+"topic": "Past simple and past continuous",
+"topic_cz": "Minulý čas prostý a průběhový",
+"level": "B1",
+"exercises": [
+{
+"id": "L04-a_past-001",
+"type": "choose",
+"q": "I ___ (was having/am having) a shower when the phone rang.",
+"a": "was having"
+},
+{
+"id": "L04-a_past-002",
+"type": "choose",
+"q": "We ___ (were watching/are watching) TV when the lights went out.",
+"a": "were watching"
+},
+{
+"id": "L04-a_past-003",
+"type": "choose",
+"q": "She ___ (was cooking/cooks) dinner when her husband came home.",
+"a": "was cooking"
+},
+{
+"id": "L04-a_past-004",
+"type": "choose",
+"q": "They ___ (were playing/play) football when it started to rain.",
+"a": "were playing"
+},
+{
+"id": "L04-a_past-005",
+"type": "choose",
+"q": "He ___ (was driving/drives) to work when he saw the accident.",
+"a": "was driving"
+},
+{
+"id": "L04-a_past-006",
+"type": "choose",
+"q": "I ___ (was reading/am reading) in bed when I heard a strange noise.",
+"a": "was reading"
+},
+{
+"id": "L04-a_past-007",
+"type": "choose",
+"q": "My dad ___ (was working/works) in the garden when he hurt his back.",
+"a": "was working"
+},
+{
+"id": "L04-a_past-008",
+"type": "choose",
+"q": "We ___ (were walking/walk) along the river when we met our old teacher.",
+"a": "were walking"
+},
+{
+"id": "L04-a_past-009",
+"type": "choose",
+"q": "The children ___ (were sleeping/sleep) when the storm began.",
+"a": "were sleeping"
+},
+{
+"id": "L04-a_past-010",
+"type": "choose",
+"q": "I ___ (was waiting/wait) for the bus when a car stopped next to me.",
+"a": "was waiting"
+},
+{
+"id": "L04-a_past-011",
+"type": "choose",
+"q": "She ___ (was talking/talks) on the phone when the baby woke up.",
+"a": "was talking"
+},
+{
+"id": "L04-a_past-012",
+"type": "choose",
+"q": "You ___ (were sitting/sit) in my seat when I came back.",
+"a": "were sitting"
+},
+{
+"id": "L04-a_past-013",
+"type": "choose",
+"q": "Grandma ___ (was living/lives) in Brno when the war ended.",
+"a": "was living"
+},
+{
+"id": "L04-a_past-014",
+"type": "choose",
+"q": "We ___ (were having/have) lunch when the news came on the radio.",
+"a": "were having"
+},
+{
+"id": "L04-a_past-015",
+"type": "choose",
+"q": "I ___ (was studying/study) in London when I met my wife.",
+"a": "was studying"
+},
+{
+"id": "L04-a_past-016",
+"type": "choose",
+"q": "He ___ (was running/runs) for the train when he dropped his phone.",
+"a": "was running"
+},
+{
+"id": "L04-a_past-017",
+"type": "choose",
+"q": "They ___ (were travelling/travel) in Asia when they decided to get married.",
+"a": "were travelling"
+},
+{
+"id": "L04-a_past-018",
+"type": "choose",
+"q": "It ___ (was snowing/snows) heavily when we left the house.",
+"a": "was snowing"
+},
+{
+"id": "L04-a_past-019",
+"type": "choose",
+"q": "I ___ (was making/make) coffee when you called.",
+"a": "was making"
+},
+{
+"id": "L04-a_past-020",
+"type": "choose",
+"q": "My parents ___ (were renovating/renovate) the house when I was born.",
+"a": "were renovating"
+},
+{
+"id": "L04-a_past-021",
+"type": "choose",
+"q": "What ___ (were you doing/are you doing) at ten o'clock last night?",
+"a": "were you doing"
+},
+{
+"id": "L04-a_past-022",
+"type": "choose",
+"q": "At this time yesterday I ___ (was flying/fly) to Rome.",
+"a": "was flying"
+},
+{
+"id": "L04-a_past-023",
+"type": "choose",
+"q": "At midnight we ___ (were still dancing/still dance).",
+"a": "were still dancing"
+},
+{
+"id": "L04-a_past-024",
+"type": "choose",
+"q": "At seven this morning she ___ (was jogging/jogs) in the park.",
+"a": "was jogging"
+},
+{
+"id": "L04-a_past-025",
+"type": "choose",
+"q": "Who ___ (were you talking/are you talking) to when I saw you yesterday?",
+"a": "were you talking"
+},
+{
+"id": "L04-a_past-026",
+"type": "choose",
+"q": "At 3 p.m. on Sunday I ___ (was sleeping/sleep) on the sofa.",
+"a": "was sleeping"
+},
+{
+"id": "L04-a_past-027",
+"type": "choose",
+"q": "This time last year we ___ (were living/live) in Spain.",
+"a": "were living"
+},
+{
+"id": "L04-a_past-028",
+"type": "choose",
+"q": "While I ___ (was cleaning/cleaned) the flat, I found my old diary.",
+"a": "was cleaning"
+},
+{
+"id": "L04-a_past-029",
+"type": "choose",
+"q": "While we ___ (were waiting/waited) at the doctor's, we read old magazines.",
+"a": "were waiting"
+},
+{
+"id": "L04-a_past-030",
+"type": "choose",
+"q": "While she ___ (was studying/studied) in Prague, she worked in a café.",
+"a": "was studying"
+},
+{
+"id": "L04-a_past-031",
+"type": "choose",
+"q": "While they ___ (were living/lived) in Canada, their son was born.",
+"a": "were living"
+},
+{
+"id": "L04-a_past-032",
+"type": "choose",
+"q": "While he ___ (was shaving/shaved), he cut himself.",
+"a": "was shaving"
+},
+{
+"id": "L04-a_past-033",
+"type": "choose",
+"q": "While I ___ (was walking/walked) the dog, it started to rain.",
+"a": "was walking"
+},
+{
+"id": "L04-a_past-034",
+"type": "choose",
+"q": "As I ___ (was leaving/left) the office, I remembered my keys.",
+"a": "was leaving"
+},
+{
+"id": "L04-a_past-035",
+"type": "choose",
+"q": "As we ___ (were driving/drove) through the village, we saw a deer.",
+"a": "were driving"
+},
+{
+"id": "L04-a_past-036",
+"type": "choose",
+"q": "While my mum ___ (was cooking/cooked), I was doing my homework.",
+"a": "was cooking"
+},
+{
+"id": "L04-a_past-037",
+"type": "choose",
+"q": "I was reading while my husband ___ (was watching/watched) the match.",
+"a": "was watching"
+},
+{
+"id": "L04-a_past-038",
+"type": "choose",
+"q": "The sun was shining and the birds ___ (were singing/sang).",
+"a": "were singing"
+},
+{
+"id": "L04-a_past-039",
+"type": "choose",
+"q": "My parents ___ (met/were meeting) in 1985.",
+"a": "met"
+},
+{
+"id": "L04-a_past-040",
+"type": "choose",
+"q": "I ___ (left/was leaving) home when I was nineteen.",
+"a": "left"
+},
+{
+"id": "L04-a_past-041",
+"type": "choose",
+"q": "We ___ (got/were getting) married in a small church in 2011.",
+"a": "got"
+},
+{
+"id": "L04-a_past-042",
+"type": "choose",
+"q": "She ___ (moved/was moving) to Prague two years ago.",
+"a": "moved"
+},
+{
+"id": "L04-a_past-043",
+"type": "choose",
+"q": "They ___ (started/were starting) a family soon after the wedding.",
+"a": "started"
+},
+{
+"id": "L04-a_past-044",
+"type": "choose",
+"q": "My grandad ___ (retired/was retiring) in 2005.",
+"a": "retired"
+},
+{
+"id": "L04-a_past-045",
+"type": "choose",
+"q": "I ___ (passed/was passing) my driving test on the third attempt.",
+"a": "passed"
+},
+{
+"id": "L04-a_past-046",
+"type": "choose",
+"q": "He ___ (lost/was losing) his job last year.",
+"a": "lost"
+},
+{
+"id": "L04-a_past-047",
+"type": "choose",
+"q": "We ___ (bought/were buying) our first flat in 2015.",
+"a": "bought"
+},
+{
+"id": "L04-a_past-048",
+"type": "choose",
+"q": "She ___ (graduated/was graduating) from university in June.",
+"a": "graduated"
+},
+{
+"id": "L04-a_past-049",
+"type": "choose",
+"q": "I ___ (finished/was finishing) school, found a job and rented a flat.",
+"a": "finished"
+},
+{
+"id": "L04-a_past-050",
+"type": "choose",
+"q": "He ___ (got up/was getting up), had a shower and went to work.",
+"a": "got up"
+},
+{
+"id": "L04-a_past-051",
+"type": "choose",
+"q": "She opened the letter, ___ (read/was reading) it and started to cry.",
+"a": "read"
+},
+{
+"id": "L04-a_past-052",
+"type": "choose",
+"q": "We arrived at the hotel, ___ (checked/were checking) in and went to bed.",
+"a": "checked"
+},
+{
+"id": "L04-a_past-053",
+"type": "choose",
+"q": "They ___ (sold/were selling) their house and moved to the countryside.",
+"a": "sold"
+},
+{
+"id": "L04-a_past-054",
+"type": "choose",
+"q": "When did you ___ (leave/left) home?",
+"a": "leave"
+},
+{
+"id": "L04-a_past-055",
+"type": "choose",
+"q": "Where ___ (did you grow/were you grow) up?",
+"a": "did you grow"
+},
+{
+"id": "L04-a_past-056",
+"type": "choose",
+"q": "How ___ (did your parents meet/were your parents meet)?",
+"a": "did your parents meet"
+},
+{
+"id": "L04-a_past-057",
+"type": "choose",
+"q": "___ (Did you enjoy/Were you enjoy) your school days?",
+"a": "Did you enjoy"
+},
+{
+"id": "L04-a_past-058",
+"type": "choose",
+"q": "Why ___ (did you move/were you move) to Brno?",
+"a": "did you move"
+},
+{
+"id": "L04-a_past-059",
+"type": "choose",
+"q": "I ___ (didn't go/wasn't go) to university.",
+"a": "didn't go"
+},
+{
+"id": "L04-a_past-060",
+"type": "choose",
+"q": "She ___ (didn't want/wasn't wanting) to leave her home town.",
+"a": "didn't want"
+},
+{
+"id": "L04-a_past-061",
+"type": "choose",
+"q": "I ___ (knew/was knowing) him very well at school.",
+"a": "knew"
+},
+{
+"id": "L04-a_past-062",
+"type": "choose",
+"q": "We ___ (loved/were loving) our first flat.",
+"a": "loved"
+},
+{
+"id": "L04-a_past-063",
+"type": "choose",
+"q": "She ___ (wanted/was wanting) to be a doctor when she was a child.",
+"a": "wanted"
+},
+{
+"id": "L04-a_past-064",
+"type": "choose",
+"q": "I ___ (didn't understand/wasn't understanding) the question, so I asked again.",
+"a": "didn't understand"
+},
+{
+"id": "L04-a_past-065",
+"type": "choose",
+"q": "The house ___ (belonged/was belonging) to my great-grandparents.",
+"a": "belonged"
+},
+{
+"id": "L04-a_past-066",
+"type": "choose",
+"q": "He ___ (seemed/was seeming) very happy at his wedding.",
+"a": "seemed"
+},
+{
+"id": "L04-a_past-067",
+"type": "choose",
+"q": "I ___ (needed/was needing) a fresh start after the divorce.",
+"a": "needed"
+},
+{
+"id": "L04-a_past-068",
+"type": "choose",
+"q": "We ___ (had/were having) a dog called Rex when I was little.",
+"a": "had"
+},
+{
+"id": "L04-a_past-069",
+"type": "choose",
+"q": "When I was a child, I ___ (lived/was living) in a small village for ten years.",
+"a": "lived"
+},
+{
+"id": "L04-a_past-070",
+"type": "choose",
+"q": "She ___ (worked/was working) at the bank for twenty years.",
+"a": "worked"
+},
+{
+"id": "L04-a_past-071",
+"type": "choose",
+"q": "They ___ (were married/were being married) for fifty years.",
+"a": "were married"
+},
+{
+"id": "L04-a_past-072",
+"type": "choose",
+"q": "I ___ (studied/was studying) medicine from 2001 to 2007.",
+"a": "studied"
+},
+{
+"id": "L04-a_past-073",
+"type": "choose",
+"q": "The phone rang while I ___ (was having/had) dinner.",
+"a": "was having"
+},
+{
+"id": "L04-a_past-074",
+"type": "choose",
+"q": "I broke my arm when I ___ (was skiing/skied) in Austria.",
+"a": "was skiing"
+},
+{
+"id": "L04-a_past-075",
+"type": "choose",
+"q": "She fell asleep while she ___ (was watching/watched) a film.",
+"a": "was watching"
+},
+{
+"id": "L04-a_past-076",
+"type": "choose",
+"q": "The fire alarm went off while we ___ (were having/had) a meeting.",
+"a": "were having"
+},
+{
+"id": "L04-a_past-077",
+"type": "choose",
+"q": "He met his wife while he ___ (was working/worked) in Berlin.",
+"a": "was working"
+},
+{
+"id": "L04-a_past-078",
+"type": "choose",
+"q": "I cut my finger while I ___ (was chopping/chopped) onions.",
+"a": "was chopping"
+},
+{
+"id": "L04-a_past-079",
+"type": "choose",
+"q": "Somebody stole my bag while I ___ (was sitting/sat) in the café.",
+"a": "was sitting"
+},
+{
+"id": "L04-a_past-080",
+"type": "choose",
+"q": "The baby woke up while I ___ (was singing/sang) in the shower.",
+"a": "was singing"
+},
+{
+"id": "L04-a_past-081",
+"type": "choose",
+"q": "When the guests arrived, we ___ (were still cleaning/still cleaned) the flat.",
+"a": "were still cleaning"
+},
+{
+"id": "L04-a_past-082",
+"type": "choose",
+"q": "When I got home, my kids ___ (were playing/played) computer games.",
+"a": "were playing"
+},
+{
+"id": "L04-a_past-083",
+"type": "choose",
+"q": "When the teacher came in, the students ___ (were talking/talked) loudly.",
+"a": "were talking"
+},
+{
+"id": "L04-a_past-084",
+"type": "choose",
+"q": "When I looked out of the window, it ___ (was raining/rained).",
+"a": "was raining"
+},
+{
+"id": "L04-a_past-085",
+"type": "choose",
+"q": "When we arrived at the party, everybody ___ (was dancing/danced).",
+"a": "was dancing"
+},
+{
+"id": "L04-a_past-086",
+"type": "choose",
+"q": "When I woke up, the sun ___ (was shining/shone).",
+"a": "was shining"
+},
+{
+"id": "L04-a_past-087",
+"type": "choose",
+"q": "When the police arrived, the thief ___ (was climbing/climbed) out of the window.",
+"a": "was climbing"
+},
+{
+"id": "L04-a_past-088",
+"type": "choose",
+"q": "I ___ (wasn't listening/didn't listen) when the teacher explained it, so I don't know the answer.",
+"a": "wasn't listening"
+},
+{
+"id": "L04-a_past-089",
+"type": "choose",
+"q": "Sorry, I ___ (wasn't paying/didn't pay) attention. Can you repeat that?",
+"a": "wasn't paying"
+},
+{
+"id": "L04-a_past-090",
+"type": "choose",
+"q": "We ___ (weren't expecting/didn't expect) visitors, so the flat was a mess.",
+"a": "weren't expecting"
+},
+{
+"id": "L04-a_past-091",
+"type": "choose",
+"q": "She ___ (wasn't feeling/didn't feel) well that day, so she stayed at home.",
+"a": "wasn't feeling"
+},
+{
+"id": "L04-a_past-092",
+"type": "choose",
+"q": "___ (Were you sleeping/Did you sleep) when I called? Sorry!",
+"a": "Were you sleeping"
+},
+{
+"id": "L04-a_past-093",
+"type": "choose",
+"q": "___ (Was it raining/Did it rain) when you left the house?",
+"a": "Was it raining"
+},
+{
+"id": "L04-a_past-094",
+"type": "choose",
+"q": "What ___ (was she wearing/did she wear) when you saw her?",
+"a": "was she wearing"
+},
+{
+"id": "L04-a_past-095",
+"type": "choose",
+"q": "Where ___ (were you living/did you live) when you met your husband?",
+"a": "were you living"
+},
+{
+"id": "L04-a_past-096",
+"type": "choose",
+"q": "I was walking home ___ (when/while) I met an old friend.",
+"a": "when"
+},
+{
+"id": "L04-a_past-097",
+"type": "choose",
+"q": "___ (While/When) we were waiting, we chatted about the old days.",
+"a": "While"
+},
+{
+"id": "L04-a_past-098",
+"type": "choose",
+"q": "The accident happened ___ (while/during) we were on holiday.",
+"a": "while"
+},
+{
+"id": "L04-a_past-099",
+"type": "choose",
+"q": "I fell asleep ___ (during/while) the film.",
+"a": "during"
+},
+{
+"id": "L04-a_past-100",
+"type": "choose",
+"q": "She called me ___ (as/during) I was getting into the car.",
+"a": "as"
+},
+{
+"id": "L04-a_past-101",
+"type": "choose",
+"q": "___ (Suddenly/While), the lights went out.",
+"a": "Suddenly"
+},
+{
+"id": "L04-a_past-102",
+"type": "choose",
+"q": "We were having a great time. ___ (Then/While) it started to rain.",
+"a": "Then"
+},
+{
+"id": "L04-a_past-103",
+"type": "choose",
+"q": "___ (In the end/At the end), we decided to stay at home.",
+"a": "In the end"
+},
+{
+"id": "L04-a_past-104",
+"type": "choose",
+"q": "I ___ (used to/was used to) play the piano when I was a child.",
+"a": "used to"
+},
+{
+"id": "L04-a_past-105",
+"type": "choose",
+"q": "Every summer we ___ (would go/were going) to the same campsite.",
+"a": "would go"
+},
+{
+"id": "L04-a_past-106",
+"type": "choose",
+"q": "My mum ___ (didn't use to/didn't used to) work when we were small.",
+"a": "didn't use to"
+},
+{
+"id": "L04-a_past-107",
+"type": "choose",
+"q": "___ (Did you use to/Did you used to) live in the city centre?",
+"a": "Did you use to"
+},
+{
+"id": "L04-a_past-108",
+"type": "choose",
+"q": "He was tired because he ___ (had worked/has worked) all night.",
+"a": "had worked"
+},
+{
+"id": "L04-a_past-109",
+"type": "gap",
+"q": "I _____ (have) a shower when the doorbell rang.",
+"a": "was having"
+},
+{
+"id": "L04-a_past-110",
+"type": "gap",
+"q": "We _____ (watch) a film when the power went off.",
+"a": "were watching"
+},
+{
+"id": "L04-a_past-111",
+"type": "gap",
+"q": "She _____ (cook) dinner when the guests arrived.",
+"a": "was cooking"
+},
+{
+"id": "L04-a_past-112",
+"type": "gap",
+"q": "It _____ (rain) when we left the cinema.",
+"a": "was raining"
+},
+{
+"id": "L04-a_past-113",
+"type": "gap",
+"q": "The children _____ (sleep) when the storm started.",
+"a": "were sleeping"
+},
+{
+"id": "L04-a_past-114",
+"type": "gap",
+"q": "What _____ (you / do) at eight o'clock last night?",
+"a": "were you doing"
+},
+{
+"id": "L04-a_past-115",
+"type": "gap",
+"q": "At midnight I _____ (still / work) on my report.",
+"a": "was still working"
+},
+{
+"id": "L04-a_past-116",
+"type": "gap",
+"q": "This time last year we _____ (live) in Vienna.",
+"a": "were living"
+},
+{
+"id": "L04-a_past-117",
+"type": "gap",
+"q": "While I _____ (wait) for the bus, I read the news.",
+"a": "was waiting"
+},
+{
+"id": "L04-a_past-118",
+"type": "gap",
+"q": "While they _____ (travel) in Peru, they met a lot of interesting people.",
+"a": "were travelling | were traveling"
+},
+{
+"id": "L04-a_past-119",
+"type": "gap",
+"q": "He hurt his back while he _____ (lift) a heavy box.",
+"a": "was lifting"
+},
+{
+"id": "L04-a_past-120",
+"type": "gap",
+"q": "I cut myself while I _____ (shave).",
+"a": "was shaving"
+},
+{
+"id": "L04-a_past-121",
+"type": "gap",
+"q": "The phone rang while we _____ (have) dinner.",
+"a": "were having"
+},
+{
+"id": "L04-a_past-122",
+"type": "gap",
+"q": "As she _____ (cross) the road, a car almost hit her.",
+"a": "was crossing"
+},
+{
+"id": "L04-a_past-123",
+"type": "gap",
+"q": "Somebody stole his wallet while he _____ (sit) on the train.",
+"a": "was sitting"
+},
+{
+"id": "L04-a_past-124",
+"type": "gap",
+"q": "I _____ (not / listen) when the teacher explained the homework.",
+"a": "wasn't listening | was not listening"
+},
+{
+"id": "L04-a_past-125",
+"type": "gap",
+"q": "We _____ (not / expect) any visitors, so the flat was a mess.",
+"a": "weren't expecting | were not expecting"
+},
+{
+"id": "L04-a_past-126",
+"type": "gap",
+"q": "_____ (you / sleep) when I called you?",
+"a": "Were you sleeping"
+},
+{
+"id": "L04-a_past-127",
+"type": "gap",
+"q": "My parents _____ (meet) at a dance in 1978.",
+"a": "met"
+},
+{
+"id": "L04-a_past-128",
+"type": "gap",
+"q": "I _____ (leave) home when I was eighteen.",
+"a": "left"
+},
+{
+"id": "L04-a_past-129",
+"type": "gap",
+"q": "They _____ (get) married in 2014.",
+"a": "got"
+},
+{
+"id": "L04-a_past-130",
+"type": "gap",
+"q": "She _____ (move) to London two years ago.",
+"a": "moved"
+},
+{
+"id": "L04-a_past-131",
+"type": "gap",
+"q": "We _____ (buy) our first car in 2008.",
+"a": "bought"
+},
+{
+"id": "L04-a_past-132",
+"type": "gap",
+"q": "My grandad _____ (retire) when he was sixty-five.",
+"a": "retired"
+},
+{
+"id": "L04-a_past-133",
+"type": "gap",
+"q": "I _____ (pass) my driving test last week.",
+"a": "passed"
+},
+{
+"id": "L04-a_past-134",
+"type": "gap",
+"q": "He _____ (lose) his job during the crisis.",
+"a": "lost"
+},
+{
+"id": "L04-a_past-135",
+"type": "gap",
+"q": "She _____ (graduate) from university in 2019.",
+"a": "graduated"
+},
+{
+"id": "L04-a_past-136",
+"type": "gap",
+"q": "When _____ (you / start) your first job?",
+"a": "did you start"
+},
+{
+"id": "L04-a_past-137",
+"type": "gap",
+"q": "Where _____ (your parents / grow) up?",
+"a": "did your parents grow"
+},
+{
+"id": "L04-a_past-138",
+"type": "gap",
+"q": "I _____ (not / go) to the party because I was ill.",
+"a": "didn't go | did not go"
+},
+{
+"id": "L04-a_past-139",
+"type": "gap",
+"q": "She _____ (not / want) to leave her friends.",
+"a": "didn't want | did not want"
+},
+{
+"id": "L04-a_past-140",
+"type": "gap",
+"q": "I _____ (know) her well when we were at school.",
+"a": "knew"
+},
+{
+"id": "L04-a_past-141",
+"type": "gap",
+"q": "We _____ (have) a cat called Micka when I was a child.",
+"a": "had"
+},
+{
+"id": "L04-a_past-142",
+"type": "gap",
+"q": "He _____ (want) to be a pilot when he was young.",
+"a": "wanted"
+},
+{
+"id": "L04-a_past-143",
+"type": "gap",
+"q": "I _____ (not / understand) the question, so I asked again.",
+"a": "didn't understand | did not understand"
+},
+{
+"id": "L04-a_past-144",
+"type": "gap",
+"q": "She opened the door, _____ (look) around and went in.",
+"a": "looked"
+},
+{
+"id": "L04-a_past-145",
+"type": "gap",
+"q": "We finished dinner, _____ (wash) the dishes and went to bed.",
+"a": "washed"
+},
+{
+"id": "L04-a_past-146",
+"type": "gap",
+"q": "He got up, _____ (make) coffee and read the paper.",
+"a": "made"
+},
+{
+"id": "L04-a_past-147",
+"type": "gap",
+"q": "I broke my leg when I _____ (ski) in the Alps.",
+"a": "was skiing"
+},
+{
+"id": "L04-a_past-148",
+"type": "gap",
+"q": "She fell asleep while she _____ (read) a book.",
+"a": "was reading"
+},
+{
+"id": "L04-a_past-149",
+"type": "gap",
+"q": "He met his wife while he _____ (work) in Germany.",
+"a": "was working"
+},
+{
+"id": "L04-a_past-150",
+"type": "gap",
+"q": "When I got home, my husband _____ (cook) dinner.",
+"a": "was cooking"
+},
+{
+"id": "L04-a_past-151",
+"type": "gap",
+"q": "When we arrived, everyone _____ (dance).",
+"a": "was dancing"
+},
+{
+"id": "L04-a_past-152",
+"type": "gap",
+"q": "When I woke up, the birds _____ (sing).",
+"a": "were singing"
+},
+{
+"id": "L04-a_past-153",
+"type": "gap",
+"q": "The accident _____ (happen) at about six o'clock.",
+"a": "happened"
+},
+{
+"id": "L04-a_past-154",
+"type": "gap",
+"q": "I _____ (see) a great film last weekend.",
+"a": "saw"
+},
+{
+"id": "L04-a_past-155",
+"type": "gap",
+"q": "We _____ (spend) our honeymoon in Greece.",
+"a": "spent"
+},
+{
+"id": "L04-a_past-156",
+"type": "gap",
+"q": "She _____ (come) of age in 1989, the year of the revolution.",
+"a": "came"
+},
+{
+"id": "L04-a_past-157",
+"type": "gap",
+"q": "They _____ (start) a family when they were very young.",
+"a": "started"
+},
+{
+"id": "L04-a_past-158",
+"type": "gap",
+"q": "When I look back on my school days, I _____ (remember) my favourite teacher.",
+"a": "remember"
+},
+{
+"id": "L04-a_past-159",
+"type": "gap",
+"q": "I was walking home _____ I met an old friend.",
+"a": "when"
+},
+{
+"id": "L04-a_past-160",
+"type": "gap",
+"q": "_____ we were waiting, it started to snow.",
+"a": "While | As | When"
+},
+{
+"id": "L04-a_past-161",
+"type": "gap",
+"q": "I fell asleep _____ the film.",
+"a": "during"
+},
+{
+"id": "L04-a_past-162",
+"type": "gap",
+"q": "We were having fun. _____, the music stopped.",
+"a": "Suddenly | Then"
+},
+{
+"id": "L04-a_past-163",
+"type": "gap",
+"q": "We were tired, so _____ the end we took a taxi.",
+"a": "in"
+},
+{
+"id": "L04-a_past-164",
+"type": "gap",
+"q": "My mum _____ (use) to read us stories every night.",
+"a": "used"
+},
+{
+"id": "L04-a_past-165",
+"type": "gap",
+"q": "He was nervous because he _____ (never / speak) in public before.",
+"a": "had never spoken | 'd never spoken"
+},
+{
+"id": "L04-a_past-166",
+"type": "choose",
+"q": "My brother ___ (was playing/plays) the guitar when the neighbours complained.",
+"a": "was playing"
+},
+{
+"id": "L04-a_past-167",
+"type": "choose",
+"q": "We ___ (were having/have) a picnic when a wasp stung me.",
+"a": "were having"
+},
+{
+"id": "L04-a_past-168",
+"type": "choose",
+"q": "I ___ (wasn't wearing/don't wear) a coat, so I got really cold.",
+"a": "wasn't wearing"
+},
+{
+"id": "L04-a_past-169",
+"type": "choose",
+"q": "Her first child ___ (was born/was being born) in 1998.",
+"a": "was born"
+}
+]
+}

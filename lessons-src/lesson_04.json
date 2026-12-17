@@ -1,0 +1,713 @@
+{
+ "week": 4,
+ "id": "L04",
+ "date": "2026-12-17",
+ "level": "B1+",
+ "title_en": "Life stories",
+ "title_cz": "Životní příběhy",
+ "grammar_focus": "Opakování: past simple vs past continuous; nové: past perfect, by the time, as soon as",
+ "goals": [
+  "vyprávět o životních událostech se slovíčky připravenými doma (make a fresh start, a turning point, look back on…)",
+  "jistě používat past simple a past continuous ve vyprávění (when, while, as)",
+  "seřadit události v čase pomocí past perfect a spojek by the time, as soon as, before, after"
+ ],
+ "vocab_core": [
+  {
+   "en": "make a fresh start",
+   "ipa": "meɪk ə freʃ stɑːt",
+   "cz": "začít znovu, začít s čistým štítem",
+   "ex": "After the divorce she moved to Brno to make a fresh start."
+  },
+  {
+   "en": "come of age",
+   "ipa": "kʌm əv eɪdʒ",
+   "cz": "dospět, dosáhnout plnoletosti",
+   "ex": "In many countries you come of age at eighteen."
+  },
+  {
+   "en": "a turning point",
+   "ipa": "ə ˈtɜːnɪŋ pɔɪnt",
+   "cz": "zlom, zlomový okamžik",
+   "ex": "Losing his job was a turning point in his life."
+  },
+  {
+   "en": "a milestone",
+   "ipa": "ə ˈmaɪlstəʊn",
+   "cz": "milník",
+   "ex": "Getting my first job was an important milestone."
+  },
+  {
+   "en": "start a family",
+   "ipa": "stɑːt ə ˈfæməli",
+   "cz": "založit rodinu",
+   "ex": "They want to buy a house before they start a family."
+  },
+  {
+   "en": "leave home",
+   "ipa": "liːv həʊm",
+   "cz": "odejít z domova (osamostatnit se)",
+   "ex": "I left home when I was nineteen and moved to Prague."
+  },
+  {
+   "en": "look back on",
+   "ipa": "lʊk bæk ɒn",
+   "cz": "ohlédnout se za, vzpomínat na",
+   "ex": "When I look back on my school days, I feel lucky."
+  },
+  {
+   "en": "an upbringing",
+   "ipa": "ən ˈʌpbrɪŋɪŋ",
+   "cz": "výchova (v dětství)",
+   "ex": "She had a strict upbringing in a small village."
+  },
+  {
+   "en": "move on",
+   "ipa": "muːv ɒn",
+   "cz": "jít dál, posunout se (v životě)",
+   "ex": "It was a hard year, but it's time to move on."
+  },
+  {
+   "en": "go through a hard time",
+   "ipa": "ɡəʊ θruː ə hɑːd taɪm",
+   "cz": "procházet těžkým obdobím",
+   "ex": "He went through a hard time after his father died."
+  }
+ ],
+ "vocab_ext": [],
+ "vocab_next": [
+  {
+   "en": "grow out of",
+   "ipa": "ɡrəʊ aʊt əv",
+   "cz": "vyrůst z (oblečení, zvyku, zájmu)",
+   "ex": "I used to love cartoons, but I grew out of them."
+  },
+  {
+   "en": "bring back memories",
+   "ipa": "brɪŋ bæk ˈmeməriz",
+   "cz": "vyvolat vzpomínky",
+   "ex": "This song really brings back memories of my school days."
+  },
+  {
+   "en": "the good old days",
+   "ipa": "ðə ɡʊd əʊld deɪz",
+   "cz": "staré dobré časy",
+   "ex": "My grandad is always talking about the good old days."
+  },
+  {
+   "en": "a thing of the past",
+   "ipa": "ə θɪŋ əv ðə pɑːst",
+   "cz": "minulost, něco, co už neexistuje",
+   "ex": "Paper maps are becoming a thing of the past."
+  },
+  {
+   "en": "change beyond recognition",
+   "ipa": "tʃeɪndʒ bɪˈjɒnd ˌrekəɡˈnɪʃn",
+   "cz": "změnit se k nepoznání",
+   "ex": "My home town has changed beyond recognition."
+  },
+  {
+   "en": "keep up with the times",
+   "ipa": "kiːp ʌp wɪð ðə taɪmz",
+   "cz": "držet krok s dobou",
+   "ex": "My parents try hard to keep up with the times."
+  },
+  {
+   "en": "feel nostalgic about",
+   "ipa": "fiːl nɒˈstældʒɪk əˈbaʊt",
+   "cz": "nostalgicky vzpomínat na",
+   "ex": "I sometimes feel nostalgic about my student years."
+  },
+  {
+   "en": "back in the day",
+   "ipa": "bæk ɪn ðə deɪ",
+   "cz": "kdysi, za starých časů",
+   "ex": "Back in the day, we didn't have mobile phones."
+  },
+  {
+   "en": "look like a different place",
+   "ipa": "lʊk laɪk ə ˈdɪfrənt pleɪs",
+   "cz": "vypadat jako úplně jiné místo",
+   "ex": "After the renovation, the square looks like a different place."
+  }
+ ],
+ "parts": [
+  {
+   "n": 1,
+   "title": "Warm-up & your words",
+   "title_cz": "Úvod a slovíčka připravená doma",
+   "minutes": 8,
+   "blocks": [
+    {
+     "type": "discussion",
+     "pair": true,
+     "label": "1A Warm-up",
+     "instr": "Discuss the questions with your partner. Use the words you prepared at home.",
+     "items": [
+      "When did you leave home? What was it like?",
+      "What has been the biggest turning point in your life so far?",
+      "When you look back on your childhood, what do you remember best?",
+      "Do you know anyone who made a fresh start in a new place? What happened?"
+     ]
+    },
+    {
+     "type": "match",
+     "label": "1B Quick check: your words",
+     "instr": "Match the sentences (1–8) with the expressions (a–h) you prepared at home.",
+     "left": [
+      "She turned eighteen and could finally vote.",
+      "After the bankruptcy he moved to Canada and opened a new business.",
+      "Meeting my wife changed everything in my life.",
+      "My parents were very strict and I had to be home by eight.",
+      "We got married and had our first baby a year later.",
+      "My graduation was one of the most important days of my life.",
+      "The breakup was painful, but now I'm ready for something new.",
+      "Last year was really difficult: I lost my job and my dad was ill."
+     ],
+     "right": [
+      "a milestone",
+      "a turning point",
+      "an upbringing",
+      "come of age",
+      "go through a hard time",
+      "make a fresh start",
+      "move on",
+      "start a family"
+     ],
+     "answers": [
+      "1d",
+      "2f",
+      "3b",
+      "4c",
+      "5h",
+      "6a",
+      "7g",
+      "8e"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Review & practice (B1)",
+   "title_cz": "Opakování a procvičování (B1)",
+   "minutes": 25,
+   "blocks": [
+    {
+     "type": "grammar_box",
+     "label": "Review: past simple vs past continuous",
+     "html": "<table class='g'><tr><th>Past simple</th><th>Past continuous</th></tr><tr><td>ukončený děj, události za sebou<br><i>I <b>left</b> home at 19 and <b>moved</b> to Prague.</i></td><td>děj probíhající v určitém okamžiku, pozadí příběhu<br><i>At ten o'clock I <b>was studying</b>.</i></td></tr><tr><td colspan='2'><b>when</b> + krátký děj, <b>while / as</b> + delší děj: <i>I <b>was walking</b> home <b>when</b> I <b>met</b> her.</i> <i><b>While</b> we <b>were living</b> in Brno, our son <b>was born</b>.</i></td></tr></table><p>Stavová slovesa (<i>know, want, be</i>) mají i v pozadí past simple: <i>I <b>knew</b> him well.</i> ✗ <i>I was knowing him.</i></p>"
+    },
+    {
+     "type": "choose",
+     "label": "2A Choose",
+     "instr": "Choose the correct form.",
+     "items": [
+      {
+       "q": "I (was having / had) a shower when the phone rang, so I didn't answer it.",
+       "a": "was having"
+      },
+      {
+       "q": "My parents (met / were meeting) in 1985 at a concert in Ostrava.",
+       "a": "met"
+      },
+      {
+       "q": "While she (was studying / studied) in Vienna, she fell in love with a musician.",
+       "a": "was studying"
+      },
+      {
+       "q": "We (were knowing / knew) each other very well at school.",
+       "a": "knew"
+      },
+      {
+       "q": "He left home at nineteen and (has rented / rented) a small flat in Prague.",
+       "a": "rented"
+      },
+      {
+       "q": "I (was waiting / waited) for the bus when I saw the accident.",
+       "a": "was waiting"
+      },
+      {
+       "q": "What (were you doing / did you do) at eight o'clock last night? I called you twice.",
+       "a": "were you doing"
+      },
+      {
+       "q": "As I (was driving / drove) to work, I suddenly remembered my sister's birthday.",
+       "a": "was driving"
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "label": "2B Complete",
+     "instr": "Put the verbs in brackets into the past simple or past continuous.",
+     "items": [
+      {
+       "q": "My grandad _____ (work) in a mine when he met my grandma.",
+       "a": "was working | worked"
+      },
+      {
+       "q": "We _____ (move) to Olomouc in 2010.",
+       "a": "moved"
+      },
+      {
+       "q": "I _____ (not / sleep) when you called – I was reading.",
+       "a": "wasn't sleeping | was not sleeping"
+      },
+      {
+       "q": "While they _____ (live) in Spain, they started a family.",
+       "a": "were living"
+      },
+      {
+       "q": "She _____ (break) her leg when she was skiing in the Alps.",
+       "a": "broke"
+      },
+      {
+       "q": "What _____ (you / do) when the lights went out?",
+       "a": "were you doing"
+      }
+     ]
+    },
+    {
+     "type": "reading",
+     "label": "2C Reading: a short biography",
+     "instr": "Read the biography and decide if the sentences are true (T) or false (F). Then discuss the questions.",
+     "title": "Jana Horáková: from village nurse to hospital director",
+     "paras": [
+      "Jana Horáková grew up in a small village near Třebíč. She had a strict but loving upbringing: her parents were farmers, and the children helped with the animals every morning before school. When Jana was fourteen, her grandmother became seriously ill. Jana spent every afternoon at her bed, and while she was looking after her, she decided to become a nurse.",
+      "At nineteen she left home and moved to Brno, where she trained at a nursing school. She was working nights at the children's hospital when she met Pavel, a young doctor. They got married three years later and soon started a family.",
+      "In 2009 Jana went through a hard time. Pavel lost his job, and they were struggling to pay the bills. A friend suggested that she apply for a management course. \"That was the turning point,\" Jana says. \"I was studying at night while the kids were sleeping. It was exhausting, but I loved it.\"",
+      "Today Jana is the director of a large hospital in Brno. When she looks back on her life, she doesn't regret anything. \"Every difficult moment taught me something,\" she says. \"If you fall, you get up and move on.\""
+     ],
+     "tf": [
+      {
+       "q": "Jana's parents were very easy-going.",
+       "a": "F"
+      },
+      {
+       "q": "Jana decided to become a nurse while she was looking after her grandmother.",
+       "a": "T"
+      },
+      {
+       "q": "Jana met Pavel at a nursing school.",
+       "a": "F"
+      },
+      {
+       "q": "Jana studied management at night.",
+       "a": "T"
+      },
+      {
+       "q": "Jana regrets some of her decisions.",
+       "a": "F"
+      }
+     ],
+     "open": [
+      {
+       "q": "Find four verbs in the past continuous in the text. Why is this tense used there?",
+       "a": "was looking after, was working, were struggling, was studying, were sleeping – děj probíhající v pozadí, během kterého se stalo něco jiného."
+      },
+      {
+       "q": "What was the biggest turning point in Jana's life? Do you know a similar story?",
+       "a": "Vlastní odpověď (management course in 2009)."
+      }
+     ]
+    },
+    {
+     "type": "error",
+     "label": "2D Find the mistake",
+     "instr": "Each sentence has one mistake. Correct it.",
+     "items": [
+      {
+       "q": "When I was a child, I was living in a small village for ten years.",
+       "a": "When I was a child, I lived in a small village for ten years."
+      },
+      {
+       "q": "I was meeting my husband at a party in 2015.",
+       "a": "I met my husband at a party in 2015."
+      },
+      {
+       "q": "While I walked home, it started to snow.",
+       "a": "While I was walking home, it started to snow."
+      },
+      {
+       "q": "She was knowing the answer, but she didn't say anything.",
+       "a": "She knew the answer, but she didn't say anything."
+      },
+      {
+       "q": "What did you do when I called you last night?",
+       "a": "What were you doing when I called you last night?"
+      },
+      {
+       "q": "They were getting married in June and moved to Brno in July.",
+       "a": "They got married in June and moved to Brno in July."
+      }
+     ]
+    },
+    {
+     "type": "task",
+     "pair": true,
+     "label": "2E A story chain",
+     "instr": "Tell a story together, one sentence each. Student A starts: <i>It was a cold evening in 1999. I was waiting for a bus when…</i> Each sentence must use the past simple or the past continuous. Use <i>when, while, as, suddenly, then, in the end</i>. After eight sentences, swap and start a new story."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Extension (B1+)",
+   "title_cz": "Rozšíření (B1+)",
+   "minutes": 22,
+   "blocks": [
+    {
+     "type": "grammar_box",
+     "label": "New grammar: past perfect; by the time, as soon as",
+     "html": "<table class='g'><tr><th>Struktura</th><th>Použití</th><th>Příklad</th></tr><tr><td><b>past perfect</b><br>had + 3. tvar slovesa</td><td>děj, který se stal <b>před</b> jiným minulým dějem (předminulý)</td><td><i>When we arrived, the film <b>had</b> already <b>started</b>.</i></td></tr><tr><td><b>by the time</b> + past simple</td><td>než, do doby kdy (první děj už byl hotový)</td><td><i><b>By the time</b> I <b>left</b> school, my parents <b>had moved</b> twice.</i></td></tr><tr><td><b>as soon as</b> + past simple</td><td>jakmile, hned jak</td><td><i><b>As soon as</b> she <b>got</b> the news, she <b>called</b> me.</i></td></tr></table><p>Porovnej: <i>When I arrived, she <b>left</b>.</i> (odešla, až jsem přišel) × <i>When I arrived, she <b>had left</b>.</i> (už byla pryč).</p>"
+    },
+    {
+     "type": "choose",
+     "label": "3A Choose",
+     "instr": "Choose the best option.",
+     "items": [
+      {
+       "q": "When we got to the station, the train (had already left / already leaves).",
+       "a": "had already left"
+      },
+      {
+       "q": "By the time I was thirty, I (had lived / have lived) in four different countries.",
+       "a": "had lived"
+      },
+      {
+       "q": "As soon as she (heard / had been hearing) the news, she phoned her mum.",
+       "a": "heard"
+      },
+      {
+       "q": "I didn't recognise him because he (had changed / has changed) so much.",
+       "a": "had changed"
+      },
+      {
+       "q": "She was nervous because she (had never flown / never flies) before.",
+       "a": "had never flown"
+      },
+      {
+       "q": "By the time the ambulance arrived, the man (had woken up / wakes up).",
+       "a": "had woken up"
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "label": "3B Complete",
+     "instr": "Put the verbs in brackets into the past perfect.",
+     "items": [
+      {
+       "q": "We were hungry because we _____ (not / eat) all day.",
+       "a": "hadn't eaten | had not eaten"
+      },
+      {
+       "q": "By the time I got home, my wife _____ (go) to bed.",
+       "a": "had gone | 'd gone"
+      },
+      {
+       "q": "He was sad because his dog _____ (die) the week before.",
+       "a": "had died | 'd died"
+      },
+      {
+       "q": "When I met Petra, she _____ (already / start) a family.",
+       "a": "had already started | 'd already started"
+      },
+      {
+       "q": "I _____ (never / see) the sea before my first trip to Croatia.",
+       "a": "had never seen | 'd never seen"
+      },
+      {
+       "q": "As soon as they _____ (finish) university, they got married.",
+       "a": "finished | had finished"
+      }
+     ]
+    },
+    {
+     "type": "listening",
+     "label": "3C Listening",
+     "instr": "Listen to Eva talking to her grandfather Josef about his life (track L04). Answer the questions. If you don't have the audio, one of you reads the transcript from the key.",
+     "items": [
+      {
+       "q": "Where did Josef grow up?",
+       "options": [
+        "on a farm in South Bohemia",
+        "in the centre of Prague",
+        "in a small town in Germany"
+       ],
+       "a": "a"
+      },
+      {
+       "q": "How old was Josef when he left home?",
+       "options": [
+        "sixteen",
+        "eighteen",
+        "twenty-one"
+       ],
+       "a": "b"
+      },
+      {
+       "q": "What had Josef done before he met Eva's grandmother?",
+       "options": [
+        "He had finished his military service.",
+        "He had lost his job.",
+        "He had moved to Vienna."
+       ],
+       "a": "a"
+      },
+      {
+       "q": "What was the turning point in Josef's life?",
+       "a": "When the factory closed in 1991 and he opened his own carpentry workshop."
+      },
+      {
+       "q": "What advice does Josef give Eva?",
+       "a": "Don't be afraid of a fresh start – if something goes wrong, learn from it and move on."
+      }
+     ]
+    },
+    {
+     "type": "roleplay",
+     "pair": true,
+     "label": "3D Interview: a life story",
+     "instr": "Interview your partner about the life of an older person they know well (a grandparent, a parent, a neighbour). Ask at least six questions, then swap. Use the phrases in the box.",
+     "cards": [
+      {
+       "who": "Student A (interviewer)",
+       "text": "Ask about: childhood and upbringing, leaving home, milestones (school, first job, starting a family), a turning point, a hard time and how they moved on. Show interest and ask follow-up questions."
+      },
+      {
+       "who": "Student B (storyteller)",
+       "text": "Tell the life story in the right order. Use the past simple for the main events, the past continuous for the background and the past perfect at least twice: <i>By the time she was twenty-five, she had…</i>"
+      }
+     ],
+     "phrases": [
+      "What was it like when…?",
+      "What happened next?",
+      "How did they feel about it?",
+      "Had they ever… before?",
+      "By the time…, they had…",
+      "As soon as…",
+      "Really? I had no idea!",
+      "That must have been hard."
+     ]
+    },
+    {
+     "type": "writing",
+     "label": "3E Writing (homework): a short biography",
+     "instr": "Write a short biography (100–130 words) of someone you admire. Include their upbringing, two milestones, a turning point and a hard time they went through. Use the past simple, the past continuous and at least <b>two</b> examples of the past perfect (<i>by the time, as soon as, before</i>)."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Summary",
+   "title_cz": "Shrnutí",
+   "minutes": 5,
+   "blocks": [
+    {
+     "type": "memory",
+     "label": "4A Your words from this lesson",
+     "instr": "Go through the words you prepared for this lesson. In pairs: one of you reads a Czech meaning, the other says the English expression and a sentence about their own life. Then look at the new words for Lesson 5 below and learn them at home."
+    },
+    {
+     "type": "memory_list",
+     "which": "core"
+    }
+   ]
+  }
+ ],
+ "listening": {
+  "id": "L04",
+  "title": "Grandad's story",
+  "lines": [
+   {
+    "sp": "Eva",
+    "voice": "female",
+    "text": "Grandad, for my school project I need to write about someone's life. Can I ask you a few questions?"
+   },
+   {
+    "sp": "Josef",
+    "voice": "male",
+    "text": "Of course. But I warn you, it's a long story!"
+   },
+   {
+    "sp": "Eva",
+    "voice": "female",
+    "text": "Where did you grow up?"
+   },
+   {
+    "sp": "Josef",
+    "voice": "male",
+    "text": "On a farm in South Bohemia. We had cows, pigs and a lot of hard work. My parents were strict, but it was a happy upbringing."
+   },
+   {
+    "sp": "Eva",
+    "voice": "female",
+    "text": "And when did you leave home?"
+   },
+   {
+    "sp": "Josef",
+    "voice": "male",
+    "text": "At eighteen. As soon as I finished school, I went to Pilsen to train as a carpenter."
+   },
+   {
+    "sp": "Eva",
+    "voice": "female",
+    "text": "Is that where you met Grandma?"
+   },
+   {
+    "sp": "Josef",
+    "voice": "male",
+    "text": "Yes. I had just finished my military service, and I was working in a furniture factory. One evening I was dancing with a friend's sister when your grandma walked in. That was it."
+   },
+   {
+    "sp": "Eva",
+    "voice": "female",
+    "text": "That's so romantic! When did you get married?"
+   },
+   {
+    "sp": "Josef",
+    "voice": "male",
+    "text": "Two years later. By the time I was twenty-five, we had started a family and bought a small house."
+   },
+   {
+    "sp": "Eva",
+    "voice": "female",
+    "text": "Was there a moment that changed everything?"
+   },
+   {
+    "sp": "Josef",
+    "voice": "male",
+    "text": "Definitely. In 1991 the factory closed. I had worked there for twenty years, and suddenly I had nothing. We went through a really hard time."
+   },
+   {
+    "sp": "Eva",
+    "voice": "female",
+    "text": "What did you do?"
+   },
+   {
+    "sp": "Josef",
+    "voice": "male",
+    "text": "Your grandma said: this is your chance to make a fresh start. So I opened my own carpentry workshop. That was the turning point. Ten years later I had six employees."
+   },
+   {
+    "sp": "Eva",
+    "voice": "female",
+    "text": "Wow. When you look back on your life, would you change anything?"
+   },
+   {
+    "sp": "Josef",
+    "voice": "male",
+    "text": "Not really. My advice? Don't be afraid of a fresh start. If something goes wrong, learn from it and move on."
+   }
+  ]
+ },
+ "next_links": "Lekce 5 (Then and now) – dřív a dnes: krátké opakování used to z lekce 2, nově be / get used to a výrazy no longer, any more. Slovíčka na lekci 5 jsou na konci této lekce, naučte se je doma.",
+ "extra_practice": [
+  {
+   "type": "choose",
+   "q": "I (was reading / read) a book when I heard a strange noise.",
+   "a": "was reading"
+  },
+  {
+   "type": "choose",
+   "q": "They (bought / were buying) their first flat in 2012.",
+   "a": "bought"
+  },
+  {
+   "type": "choose",
+   "q": "While we (were waiting / waited) for the bus, it started to rain.",
+   "a": "were waiting"
+  },
+  {
+   "type": "choose",
+   "q": "By the time we arrived, everyone (had gone / goes) home.",
+   "a": "had gone"
+  },
+  {
+   "type": "choose",
+   "q": "As soon as he (got / was getting) the job offer, he accepted it.",
+   "a": "got"
+  },
+  {
+   "type": "choose",
+   "q": "She looked tired because she (hadn't slept / doesn't sleep) well.",
+   "a": "hadn't slept"
+  },
+  {
+   "type": "choose",
+   "q": "After the divorce he moved abroad to make a fresh (start / beginning).",
+   "a": "start"
+  },
+  {
+   "type": "choose",
+   "q": "Losing her job was a (turning / changing) point in her life.",
+   "a": "turning"
+  },
+  {
+   "type": "choose",
+   "q": "In many countries you come of (age / adult) at eighteen.",
+   "a": "age"
+  },
+  {
+   "type": "choose",
+   "q": "They want to start a (family / home) before they turn thirty.",
+   "a": "family"
+  },
+  {
+   "type": "gap",
+   "q": "I _____ (cook) dinner when the guests arrived.",
+   "a": "was cooking"
+  },
+  {
+   "type": "gap",
+   "q": "We _____ (meet) at university in 2004.",
+   "a": "met"
+  },
+  {
+   "type": "gap",
+   "q": "By the time she was twenty, she _____ (live) in three countries.",
+   "a": "had lived | 'd lived"
+  },
+  {
+   "type": "gap",
+   "q": "When I look _____ on my school days, I feel happy.",
+   "a": "back"
+  },
+  {
+   "type": "gap",
+   "q": "It was a hard year, but now it's time to move _____.",
+   "a": "on"
+  },
+  {
+   "type": "gap",
+   "q": "He went _____ a hard time after his divorce.",
+   "a": "through"
+  },
+  {
+   "type": "gap",
+   "q": "She had a very strict _____ (bring up).",
+   "a": "upbringing"
+  },
+  {
+   "type": "order",
+   "q": "was / I / when / reading / she / called",
+   "a": "I was reading when she called."
+  },
+  {
+   "type": "order",
+   "q": "had / the / film / started / already",
+   "a": "The film had already started."
+  },
+  {
+   "type": "order",
+   "q": "left / I / home / at / nineteen",
+   "a": "I left home at nineteen."
+  },
+  {
+   "type": "order",
+   "q": "an / milestone / was / it / important",
+   "a": "It was an important milestone."
+  }
+ ]
+}

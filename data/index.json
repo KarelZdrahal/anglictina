@@ -1,5 +1,5 @@
 {
- "version": 21,
+ "version": 22,
  "lessons": [
   {
    "file": "lessons/L01.json",
@@ -24,6 +24,14 @@
    "id": "L03",
    "week": 3,
    "title": "Travel experiences"
+  },
+  {
+   "file": "lessons/L04.json",
+   "v": 1,
+   "h": "4ff1118e6bd7",
+   "id": "L04",
+   "week": 4,
+   "title": "Life stories"
   }
  ],
  "bank": [
@@ -202,6 +210,14 @@
    "id": "pack22",
    "topic": "Language & communication",
    "count": 50
+  },
+  {
+   "file": "bank/pack23.json",
+   "v": 1,
+   "h": "f1979703d682",
+   "id": "pack23",
+   "topic": "Decisions & problem-solving",
+   "count": 50
   }
  ],
  "practice": [
@@ -348,6 +364,54 @@
    "id": "L03-f_listening",
    "topic": "Listening",
    "count": 37
+  },
+  {
+   "file": "practice/L04-a_past.json",
+   "v": 1,
+   "h": "1ecfa9db240b",
+   "id": "L04-a_past",
+   "topic": "Past simple and past continuous",
+   "count": 169
+  },
+  {
+   "file": "practice/L04-b_perfect.json",
+   "v": 1,
+   "h": "c6d45b424659",
+   "id": "L04-b_perfect",
+   "topic": "Past perfect and time linkers",
+   "count": 101
+  },
+  {
+   "file": "practice/L04-c_vocab.json",
+   "v": 1,
+   "h": "4bf9ccd9e546",
+   "id": "L04-c_vocab",
+   "topic": "Life stories – vocabulary",
+   "count": 99
+  },
+  {
+   "file": "practice/L04-d_translate.json",
+   "v": 1,
+   "h": "cfd99f8ecea2",
+   "id": "L04-d_translate",
+   "topic": "Translation",
+   "count": 62
+  },
+  {
+   "file": "practice/L04-e_reading.json",
+   "v": 1,
+   "h": "cabbccd9e3ae",
+   "id": "L04-e_reading",
+   "topic": "Reading – articles",
+   "count": 30
+  },
+  {
+   "file": "practice/L04-f_listening.json",
+   "v": 1,
+   "h": "f05038f948d3",
+   "id": "L04-f_listening",
+   "topic": "Listening",
+   "count": 32
   }
  ]
 }

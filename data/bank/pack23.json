@@ -1,0 +1,358 @@
+{
+"id": "pack23",
+"topic": "Decisions & problem-solving",
+"topic_cz": "Rozhodování a řešení problémů",
+"level": "B1+/B2/C1",
+"words": [
+{
+"id": "b23-weigh-up",
+"en": "weigh up",
+"cz": "zvážit",
+"ex": "We need to weigh up the costs and benefits.",
+"level": "B2"
+},
+{
+"id": "b23-a-dilemma",
+"en": "a dilemma",
+"cz": "dilema",
+"ex": "I'm facing a real dilemma: stay or go?",
+"level": "B2"
+},
+{
+"id": "b23-opt-for",
+"en": "opt for",
+"cz": "zvolit, rozhodnout se pro",
+"ex": "In the end we opted for the cheaper flat.",
+"level": "C1"
+},
+{
+"id": "b23-a-gut-feeling",
+"en": "a gut feeling",
+"cz": "vnitřní pocit, intuice",
+"ex": "I had a gut feeling that something was wrong.",
+"level": "B2"
+},
+{
+"id": "b23-in-hindsight",
+"en": "in hindsight",
+"cz": "zpětně, s odstupem",
+"ex": "In hindsight, it was the right decision.",
+"level": "C1"
+},
+{
+"id": "b23-bite-the-bullet",
+"en": "bite the bullet",
+"cz": "kousnout do kyselého jablka",
+"ex": "I finally bit the bullet and went to the dentist.",
+"level": "C1"
+},
+{
+"id": "b23-a-no-brainer",
+"en": "a no-brainer",
+"cz": "jasná věc, není o čem přemýšlet",
+"ex": "Free training for staff? That's a no-brainer.",
+"level": "C1"
+},
+{
+"id": "b23-jump-to-conclusions",
+"en": "jump to conclusions",
+"cz": "dělat ukvapené závěry",
+"ex": "Don't jump to conclusions – wait for the facts.",
+"level": "B2"
+},
+{
+"id": "b23-a-setback",
+"en": "a setback",
+"cz": "nezdar, komplikace",
+"ex": "The injury was a serious setback for her career.",
+"level": "B2"
+},
+{
+"id": "b23-on-impulse",
+"en": "on impulse",
+"cz": "impulzivně, z náhlého popudu",
+"ex": "I bought the dress on impulse.",
+"level": "B2"
+},
+{
+"id": "b23-settle-on",
+"en": "settle on",
+"cz": "rozhodnout se pro, shodnout se na",
+"ex": "We finally settled on a name for the baby.",
+"level": "C1"
+},
+{
+"id": "b23-the-lesser-of-two-evils",
+"en": "the lesser of two evils",
+"cz": "menší zlo",
+"ex": "Taking the train was the lesser of two evils.",
+"level": "C1"
+},
+{
+"id": "b23-backfire",
+"en": "backfire",
+"cz": "obrátit se proti někomu, nevyjít",
+"ex": "His plan backfired and he lost the client.",
+"level": "B2"
+},
+{
+"id": "b23-reconsider",
+"en": "reconsider",
+"cz": "přehodnotit",
+"ex": "Please reconsider your decision.",
+"level": "B2"
+},
+{
+"id": "b23-think-outside-the-box",
+"en": "think outside the box",
+"cz": "přemýšlet nekonvenčně",
+"ex": "We need to think outside the box to solve this.",
+"level": "B2"
+},
+{
+"id": "b23-a-drawback",
+"en": "a drawback",
+"cz": "nevýhoda",
+"ex": "The main drawback of the job is the long commute.",
+"level": "B2"
+},
+{
+"id": "b23-a-pros-and-cons-list",
+"en": "a pros and cons list",
+"cz": "seznam pro a proti",
+"ex": "I made a pros and cons list before I accepted the offer.",
+"level": "B1+"
+},
+{
+"id": "b23-sleep-on-it",
+"en": "sleep on it",
+"cz": "vyspat se na to",
+"ex": "Don't decide now – sleep on it.",
+"level": "B2"
+},
+{
+"id": "b23-take-the-plunge",
+"en": "take the plunge",
+"cz": "odvážit se, skočit do toho",
+"ex": "They took the plunge and moved to Spain.",
+"level": "B2"
+},
+{
+"id": "b23-a-last-resort",
+"en": "a last resort",
+"cz": "poslední možnost",
+"ex": "Only call the police as a last resort.",
+"level": "B2"
+},
+{
+"id": "b23-an-alternative",
+"en": "an alternative",
+"cz": "alternativa, jiná možnost",
+"ex": "Is there an alternative to surgery?",
+"level": "B1+"
+},
+{
+"id": "b23-a-viable-option",
+"en": "a viable option",
+"cz": "reálná, schůdná možnost",
+"ex": "Renting is not a viable option for us.",
+"level": "C1"
+},
+{
+"id": "b23-narrow-down",
+"en": "narrow down",
+"cz": "zúžit (výběr)",
+"ex": "We've narrowed it down to three candidates.",
+"level": "B2"
+},
+{
+"id": "b23-a-trade-off",
+"en": "a trade-off",
+"cz": "kompromis mezi dvěma výhodami",
+"ex": "There's always a trade-off between price and quality.",
+"level": "C1"
+},
+{
+"id": "b23-get-to-the-bottom-of",
+"en": "get to the bottom of",
+"cz": "přijít něčemu na kloub",
+"ex": "We must get to the bottom of this problem.",
+"level": "C1"
+},
+{
+"id": "b23-a-stumbling-block",
+"en": "a stumbling block",
+"cz": "kámen úrazu, překážka",
+"ex": "Money is the main stumbling block.",
+"level": "C1"
+},
+{
+"id": "b23-tackle",
+"en": "tackle",
+"cz": "řešit, pustit se do",
+"ex": "The government must tackle unemployment.",
+"level": "B2"
+},
+{
+"id": "b23-overcome",
+"en": "overcome",
+"cz": "překonat",
+"ex": "She overcame her fear of flying.",
+"level": "B2"
+},
+{
+"id": "b23-resolve",
+"en": "resolve",
+"cz": "vyřešit, urovnat",
+"ex": "The dispute was resolved after long talks.",
+"level": "B2"
+},
+{
+"id": "b23-a-solution",
+"en": "a solution",
+"cz": "řešení",
+"ex": "There's no easy solution to this problem.",
+"level": "B1+"
+},
+{
+"id": "b23-a-temporary-fix",
+"en": "a temporary fix",
+"cz": "dočasné řešení",
+"ex": "The tape is only a temporary fix.",
+"level": "B2"
+},
+{
+"id": "b23-a-long-term-solution",
+"en": "a long-term solution",
+"cz": "dlouhodobé řešení",
+"ex": "We need a long-term solution, not a quick fix.",
+"level": "B2"
+},
+{
+"id": "b23-a-knock-on-effect",
+"en": "a knock-on effect",
+"cz": "řetězový dopad",
+"ex": "The strike had a knock-on effect on other industries.",
+"level": "C1"
+},
+{
+"id": "b23-foresee",
+"en": "foresee",
+"cz": "předvídat",
+"ex": "Nobody could have foreseen the crisis.",
+"level": "C1"
+},
+{
+"id": "b23-a-risk-taker",
+"en": "a risk-taker",
+"cz": "člověk, který riskuje",
+"ex": "He's a natural risk-taker.",
+"level": "B2"
+},
+{
+"id": "b23-play-it-safe",
+"en": "play it safe",
+"cz": "hrát to na jistotu",
+"ex": "I'd rather play it safe and book early.",
+"level": "B2"
+},
+{
+"id": "b23-hesitate",
+"en": "hesitate",
+"cz": "váhat",
+"ex": "Don't hesitate to call me if you need help.",
+"level": "B1+"
+},
+{
+"id": "b23-make-a-snap-decision",
+"en": "make a snap decision",
+"cz": "rozhodnout se bleskově",
+"ex": "I had to make a snap decision.",
+"level": "C1"
+},
+{
+"id": "b23-have-mixed-feelings",
+"en": "have mixed feelings",
+"cz": "mít smíšené pocity",
+"ex": "I have mixed feelings about moving abroad.",
+"level": "B2"
+},
+{
+"id": "b23-torn-between",
+"en": "torn between",
+"cz": "rozpolcený mezi",
+"ex": "I'm torn between the two job offers.",
+"level": "C1"
+},
+{
+"id": "b23-a-consequence",
+"en": "a consequence",
+"cz": "důsledek",
+"ex": "Every choice has consequences.",
+"level": "B1+"
+},
+{
+"id": "b23-a-compromise",
+"en": "a compromise",
+"cz": "kompromis",
+"ex": "In the end we reached a compromise.",
+"level": "B2"
+},
+{
+"id": "b23-weigh-the-risks",
+"en": "weigh the risks",
+"cz": "zvážit rizika",
+"ex": "You should weigh the risks before investing.",
+"level": "B2"
+},
+{
+"id": "b23-a-wise-move",
+"en": "a wise move",
+"cz": "chytrý tah",
+"ex": "Selling the shares early was a wise move.",
+"level": "B2"
+},
+{
+"id": "b23-go-back-on-your-word",
+"en": "go back on your word",
+"cz": "nedodržet slovo",
+"ex": "He never goes back on his word.",
+"level": "B2"
+},
+{
+"id": "b23-a-judgement-call",
+"en": "a judgement call",
+"cz": "věc úsudku, rozhodnutí podle uvážení",
+"ex": "Whether to cancel the match is a judgement call.",
+"level": "C1"
+},
+{
+"id": "b23-take-sth-into-account",
+"en": "take sth into account",
+"cz": "vzít něco v úvahu",
+"ex": "We must take the weather into account.",
+"level": "B2"
+},
+{
+"id": "b23-make-an-informed-decision",
+"en": "make an informed decision",
+"cz": "rozhodnout se s dostatkem informací",
+"ex": "Read the reviews so you can make an informed decision.",
+"level": "B2"
+},
+{
+"id": "b23-leave-sth-to-chance",
+"en": "leave sth to chance",
+"cz": "nechat něco náhodě",
+"ex": "We didn't want to leave anything to chance.",
+"level": "C1"
+},
+{
+"id": "b23-back-down",
+"en": "back down",
+"cz": "ustoupit, vzdát se (v sporu)",
+"ex": "Neither side was willing to back down.",
+"level": "C1"
+}
+]
+}

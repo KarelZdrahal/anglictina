@@ -1,0 +1,393 @@
+{
+"id": "L04-f_listening",
+"lesson": "L04",
+"topic": "Listening",
+"topic_cz": "Poslech",
+"level": "B1",
+"exercises": [
+{
+"id": "L04-f_listening-001",
+"type": "listen",
+"q": "Where was the grandmother working?",
+"a": "in a shop",
+"options": [
+"in a shop",
+"in a school",
+"in a hospital"
+],
+"text": "My grandparents met in 1962. My grandma was working in a shop in Brno, and my grandad came in to buy a present for his sister. He came back the next day, and the day after that. Three months later they got married."
+},
+{
+"id": "L04-f_listening-002",
+"type": "listen",
+"q": "Why did the grandfather first come in?",
+"a": "to buy a present for his sister",
+"options": [
+"to buy a present for his sister",
+"to ask for a job",
+"to meet a friend"
+],
+"text": "My grandparents met in 1962. My grandma was working in a shop in Brno, and my grandad came in to buy a present for his sister. He came back the next day, and the day after that. Three months later they got married."
+},
+{
+"id": "L04-f_listening-003",
+"type": "listen",
+"q": "When did they get married?",
+"a": "three months later",
+"options": [
+"three months later",
+"three years later",
+"in 1962 on the same day"
+],
+"text": "My grandparents met in 1962. My grandma was working in a shop in Brno, and my grandad came in to buy a present for his sister. He came back the next day, and the day after that. Three months later they got married."
+},
+{
+"id": "L04-f_listening-004",
+"type": "listen",
+"q": "Why did the speaker move to Prague?",
+"a": "to study",
+"options": [
+"to study",
+"to work",
+"to get married"
+],
+"text": "I left home when I was eighteen. I moved to Prague to study, and I shared a tiny flat with three other students. At first I felt really homesick, but by the time I finished my first year, I didn't want to go back."
+},
+{
+"id": "L04-f_listening-005",
+"type": "listen",
+"q": "How did the speaker feel at first?",
+"a": "homesick",
+"options": [
+"homesick",
+"excited",
+"bored"
+],
+"text": "I left home when I was eighteen. I moved to Prague to study, and I shared a tiny flat with three other students. At first I felt really homesick, but by the time I finished my first year, I didn't want to go back."
+},
+{
+"id": "L04-f_listening-006",
+"type": "listen",
+"q": "Where was the speaker going?",
+"a": "to a job interview",
+"options": [
+"to a job interview",
+"to the airport",
+"to a wedding"
+],
+"text": "The worst moment of my life? I was driving to an important job interview when my car broke down on the motorway. It was raining, my phone was dead and nobody stopped. By the time I got to the company, they had already chosen someone else."
+},
+{
+"id": "L04-f_listening-007",
+"type": "listen",
+"q": "What was the weather like?",
+"a": "It was raining.",
+"options": [
+"It was raining.",
+"It was snowing.",
+"It was sunny."
+],
+"text": "The worst moment of my life? I was driving to an important job interview when my car broke down on the motorway. It was raining, my phone was dead and nobody stopped. By the time I got to the company, they had already chosen someone else."
+},
+{
+"id": "L04-f_listening-008",
+"type": "listen",
+"q": "What had happened by the time the speaker arrived?",
+"a": "The company had chosen someone else.",
+"options": [
+"The company had chosen someone else.",
+"The office had closed.",
+"The interview had been moved."
+],
+"text": "The worst moment of my life? I was driving to an important job interview when my car broke down on the motorway. It was raining, my phone was dead and nobody stopped. By the time I got to the company, they had already chosen someone else."
+},
+{
+"id": "L04-f_listening-009",
+"type": "listen",
+"q": "What did the couple buy?",
+"a": "an old farmhouse",
+"options": [
+"an old farmhouse",
+"a new flat",
+"a small shop"
+],
+"text": "After twenty years in the city, my husband and I decided to make a fresh start. We sold our flat, bought an old farmhouse in the mountains and started keeping goats. Our friends thought we were crazy, but we've never been happier."
+},
+{
+"id": "L04-f_listening-010",
+"type": "listen",
+"q": "What did their friends think?",
+"a": "They thought they were crazy.",
+"options": [
+"They thought they were crazy.",
+"They wanted to join them.",
+"They thought it was a good idea."
+],
+"text": "After twenty years in the city, my husband and I decided to make a fresh start. We sold our flat, bought an old farmhouse in the mountains and started keeping goats. Our friends thought we were crazy, but we've never been happier."
+},
+{
+"id": "L04-f_listening-011",
+"type": "listen",
+"q": "What was the teacher like?",
+"a": "strict but supportive",
+"options": [
+"strict but supportive",
+"lazy and boring",
+"funny but unfair"
+],
+"text": "When I look back on my school days, I mostly remember my English teacher, Mr Beneš. He was strict, but he always believed in us. As soon as I got my first job abroad, I wrote him a letter to say thank you."
+},
+{
+"id": "L04-f_listening-012",
+"type": "listen",
+"q": "What did the speaker do after getting a job abroad?",
+"a": "wrote the teacher a letter",
+"options": [
+"wrote the teacher a letter",
+"visited the school",
+"called the teacher"
+],
+"text": "When I look back on my school days, I mostly remember my English teacher, Mr Beneš. He was strict, but he always believed in us. As soon as I got my first job abroad, I wrote him a letter to say thank you."
+},
+{
+"id": "L04-f_listening-013",
+"type": "listen",
+"q": "Why were the speaker's parents different?",
+"a": "They had had a strict upbringing themselves.",
+"options": [
+"They had had a strict upbringing themselves.",
+"They didn't have time for the children.",
+"They lived abroad."
+],
+"text": "My parents had a very strict upbringing themselves, so they decided to be different with us. We could stay out late, choose our own clothes and decide what to study. Looking back, I think they gave us a lot of freedom, maybe too much."
+},
+{
+"id": "L04-f_listening-014",
+"type": "listen",
+"q": "What does the speaker think now?",
+"a": "They had maybe too much freedom.",
+"options": [
+"They had maybe too much freedom.",
+"Their parents were too strict.",
+"They should have studied more."
+],
+"text": "My parents had a very strict upbringing themselves, so they decided to be different with us. We could stay out late, choose our own clothes and decide what to study. Looking back, I think they gave us a lot of freedom, maybe too much."
+},
+{
+"id": "L04-f_listening-015",
+"type": "listen",
+"q": "What happened to the speaker's husband?",
+"a": "He lost his job.",
+"options": [
+"He lost his job.",
+"He was in hospital.",
+"He moved abroad."
+],
+"text": "Last year we went through a really hard time. My husband lost his job, and then our son was in hospital for a month. But friends and neighbours helped us so much. Now everything is fine, and we've learnt who our real friends are."
+},
+{
+"id": "L04-f_listening-016",
+"type": "listen",
+"q": "How long was the son in hospital?",
+"a": "a month",
+"options": [
+"a month",
+"a week",
+"a year"
+],
+"text": "Last year we went through a really hard time. My husband lost his job, and then our son was in hospital for a month. But friends and neighbours helped us so much. Now everything is fine, and we've learnt who our real friends are."
+},
+{
+"id": "L04-f_listening-017",
+"type": "listen",
+"q": "Who helped the family?",
+"a": "friends and neighbours",
+"options": [
+"friends and neighbours",
+"the husband's company",
+"nobody"
+],
+"text": "Last year we went through a really hard time. My husband lost his job, and then our son was in hospital for a month. But friends and neighbours helped us so much. Now everything is fine, and we've learnt who our real friends are."
+},
+{
+"id": "L04-f_listening-018",
+"type": "listen",
+"q": "What was the speaker doing when they saw the dog?",
+"a": "cycling home from work",
+"options": [
+"cycling home from work",
+"walking in the park",
+"driving to work"
+],
+"text": "I was cycling home from work when I saw a small dog in the middle of the road. I stopped, picked it up and took it home. I put up posters, but nobody called. That was six years ago, and Max is still with us."
+},
+{
+"id": "L04-f_listening-019",
+"type": "listen",
+"q": "How long has Max been with the speaker?",
+"a": "six years",
+"options": [
+"six years",
+"six months",
+"six weeks"
+],
+"text": "I was cycling home from work when I saw a small dog in the middle of the road. I stopped, picked it up and took it home. I put up posters, but nobody called. That was six years ago, and Max is still with us."
+},
+{
+"id": "L04-f_listening-020",
+"type": "listen",
+"q": "How many times had the speaker failed the test?",
+"a": "twice",
+"options": [
+"twice",
+"once",
+"three times"
+],
+"text": "My first big milestone was getting my driving licence. I had failed the test twice, so when I finally passed, I was so happy that I drove around the town for three hours. My dad wasn't happy when he saw how much petrol I had used."
+},
+{
+"id": "L04-f_listening-021",
+"type": "listen",
+"q": "Why wasn't the father happy?",
+"a": "The speaker had used a lot of petrol.",
+"options": [
+"The speaker had used a lot of petrol.",
+"The speaker had crashed the car.",
+"The speaker had come home late."
+],
+"text": "My first big milestone was getting my driving licence. I had failed the test twice, so when I finally passed, I was so happy that I drove around the town for three hours. My dad wasn't happy when he saw how much petrol I had used."
+},
+{
+"id": "L04-f_listening-022",
+"type": "listen",
+"q": "How old was the speaker in the summer of 2001?",
+"a": "sixteen",
+"options": [
+"sixteen",
+"twenty",
+"twelve"
+],
+"text": "This song really brings back memories. I was sixteen, it was the summer of 2001, and we were sitting by the lake with my friends every evening. We didn't have mobile phones back in the day, so we just talked and played the guitar until midnight."
+},
+{
+"id": "L04-f_listening-023",
+"type": "listen",
+"q": "What did the friends do every evening?",
+"a": "talked and played the guitar",
+"options": [
+"talked and played the guitar",
+"watched films",
+"played football"
+],
+"text": "This song really brings back memories. I was sixteen, it was the summer of 2001, and we were sitting by the lake with my friends every evening. We didn't have mobile phones back in the day, so we just talked and played the guitar until midnight."
+},
+{
+"id": "L04-f_listening-024",
+"type": "listen",
+"q": "How long had the speaker been away?",
+"a": "almost thirty years",
+"options": [
+"almost thirty years",
+"three years",
+"thirteen years"
+],
+"text": "I hadn't seen my home town for almost thirty years, so last month I went back. It has changed beyond recognition. The old factory is now a shopping centre, and there's a motorway where our football field used to be. I felt a bit sad, to be honest."
+},
+{
+"id": "L04-f_listening-025",
+"type": "listen",
+"q": "What is the old factory now?",
+"a": "a shopping centre",
+"options": [
+"a shopping centre",
+"a football field",
+"a museum"
+],
+"text": "I hadn't seen my home town for almost thirty years, so last month I went back. It has changed beyond recognition. The old factory is now a shopping centre, and there's a motorway where our football field used to be. I felt a bit sad, to be honest."
+},
+{
+"id": "L04-f_listening-026",
+"type": "listen",
+"q": "How did the speaker feel?",
+"a": "a bit sad",
+"options": [
+"a bit sad",
+"very happy",
+"angry"
+],
+"text": "I hadn't seen my home town for almost thirty years, so last month I went back. It has changed beyond recognition. The old factory is now a shopping centre, and there's a motorway where our football field used to be. I felt a bit sad, to be honest."
+},
+{
+"id": "L04-f_listening-027",
+"type": "listen",
+"q": "How often does the grandmother video-call the family?",
+"a": "every Sunday",
+"options": [
+"every Sunday",
+"every day",
+"once a month"
+],
+"text": "My grandma is eighty-five, but she really keeps up with the times. She has a smartphone, she video-calls us every Sunday and she even sells her old books online. Last week she asked me how to start a podcast!"
+},
+{
+"id": "L04-f_listening-028",
+"type": "listen",
+"q": "What did she ask last week?",
+"a": "how to start a podcast",
+"options": [
+"how to start a podcast",
+"how to buy a smartphone",
+"how to sell books"
+],
+"text": "My grandma is eighty-five, but she really keeps up with the times. She has a smartphone, she video-calls us every Sunday and she even sells her old books online. Last week she asked me how to start a podcast!"
+},
+{
+"id": "L04-f_listening-029",
+"type": "listen",
+"q": "What were they doing when it started to rain?",
+"a": "having a picnic",
+"options": [
+"having a picnic",
+"playing football",
+"walking the dog"
+],
+"text": "We were having a picnic in the park when it suddenly started to rain. Everybody ran under a big tree, and that's where I started talking to a young man with a funny umbrella. Five years later, he's my husband."
+},
+{
+"id": "L04-f_listening-030",
+"type": "listen",
+"q": "What was special about the young man?",
+"a": "He had a funny umbrella.",
+"options": [
+"He had a funny umbrella.",
+"He was wearing a hat.",
+"He was very tall."
+],
+"text": "We were having a picnic in the park when it suddenly started to rain. Everybody ran under a big tree, and that's where I started talking to a young man with a funny umbrella. Five years later, he's my husband."
+},
+{
+"id": "L04-f_listening-031",
+"type": "listen",
+"q": "How many countries had the speaker lived in by the age of thirty?",
+"a": "four",
+"options": [
+"four",
+"six",
+"ten"
+],
+"text": "By the time I was thirty, I had lived in four countries and changed jobs six times. Then I met my wife, and everything changed. We settled down in a small town near Olomouc, started a family and I've been working at the same school for ten years now."
+},
+{
+"id": "L04-f_listening-032",
+"type": "listen",
+"q": "Where does the speaker work now?",
+"a": "at a school",
+"options": [
+"at a school",
+"in a bank",
+"in a shop"
+],
+"text": "By the time I was thirty, I had lived in four countries and changed jobs six times. Then I met my wife, and everything changed. We settled down in a small town near Olomouc, started a family and I've been working at the same school for ten years now."
+}
+]
+}

@@ -1,0 +1,75 @@
+#Listening|Poslech
+@listen
+My grandparents met in 1962. My grandma was working in a shop in Brno, and my grandad came in to buy a present for his sister. He came back the next day, and the day after that. Three months later they got married.
+@q ## Where was the grandmother working? ## in a shop / in a school / in a hospital ## in a shop
+@q ## Why did the grandfather first come in? ## to buy a present for his sister / to ask for a job / to meet a friend ## to buy a present for his sister
+@q ## When did they get married? ## three months later / three years later / in 1962 on the same day ## three months later
+@end
+@listen
+I left home when I was eighteen. I moved to Prague to study, and I shared a tiny flat with three other students. At first I felt really homesick, but by the time I finished my first year, I didn't want to go back.
+@q ## Why did the speaker move to Prague? ## to study / to work / to get married ## to study
+@q ## How did the speaker feel at first? ## homesick / excited / bored ## homesick
+@end
+@listen
+The worst moment of my life? I was driving to an important job interview when my car broke down on the motorway. It was raining, my phone was dead and nobody stopped. By the time I got to the company, they had already chosen someone else.
+@q ## Where was the speaker going? ## to a job interview / to the airport / to a wedding ## to a job interview
+@q ## What was the weather like? ## It was raining. / It was snowing. / It was sunny. ## It was raining.
+@q ## What had happened by the time the speaker arrived? ## The company had chosen someone else. / The office had closed. / The interview had been moved. ## The company had chosen someone else.
+@end
+@listen
+After twenty years in the city, my husband and I decided to make a fresh start. We sold our flat, bought an old farmhouse in the mountains and started keeping goats. Our friends thought we were crazy, but we've never been happier.
+@q ## What did the couple buy? ## an old farmhouse / a new flat / a small shop ## an old farmhouse
+@q ## What did their friends think? ## They thought they were crazy. / They wanted to join them. / They thought it was a good idea. ## They thought they were crazy.
+@end
+@listen
+When I look back on my school days, I mostly remember my English teacher, Mr Beneš. He was strict, but he always believed in us. As soon as I got my first job abroad, I wrote him a letter to say thank you.
+@q ## What was the teacher like? ## strict but supportive / lazy and boring / funny but unfair ## strict but supportive
+@q ## What did the speaker do after getting a job abroad? ## wrote the teacher a letter / visited the school / called the teacher ## wrote the teacher a letter
+@end
+@listen
+My parents had a very strict upbringing themselves, so they decided to be different with us. We could stay out late, choose our own clothes and decide what to study. Looking back, I think they gave us a lot of freedom, maybe too much.
+@q ## Why were the speaker's parents different? ## They had had a strict upbringing themselves. / They didn't have time for the children. / They lived abroad. ## They had had a strict upbringing themselves.
+@q ## What does the speaker think now? ## They had maybe too much freedom. / Their parents were too strict. / They should have studied more. ## They had maybe too much freedom.
+@end
+@listen
+Last year we went through a really hard time. My husband lost his job, and then our son was in hospital for a month. But friends and neighbours helped us so much. Now everything is fine, and we've learnt who our real friends are.
+@q ## What happened to the speaker's husband? ## He lost his job. / He was in hospital. / He moved abroad. ## He lost his job.
+@q ## How long was the son in hospital? ## a month / a week / a year ## a month
+@q ## Who helped the family? ## friends and neighbours / the husband's company / nobody ## friends and neighbours
+@end
+@listen
+I was cycling home from work when I saw a small dog in the middle of the road. I stopped, picked it up and took it home. I put up posters, but nobody called. That was six years ago, and Max is still with us.
+@q ## What was the speaker doing when they saw the dog? ## cycling home from work / walking in the park / driving to work ## cycling home from work
+@q ## How long has Max been with the speaker? ## six years / six months / six weeks ## six years
+@end
+@listen
+My first big milestone was getting my driving licence. I had failed the test twice, so when I finally passed, I was so happy that I drove around the town for three hours. My dad wasn't happy when he saw how much petrol I had used.
+@q ## How many times had the speaker failed the test? ## twice / once / three times ## twice
+@q ## Why wasn't the father happy? ## The speaker had used a lot of petrol. / The speaker had crashed the car. / The speaker had come home late. ## The speaker had used a lot of petrol.
+@end
+@listen
+This song really brings back memories. I was sixteen, it was the summer of 2001, and we were sitting by the lake with my friends every evening. We didn't have mobile phones back in the day, so we just talked and played the guitar until midnight.
+@q ## How old was the speaker in the summer of 2001? ## sixteen / twenty / twelve ## sixteen
+@q ## What did the friends do every evening? ## talked and played the guitar / watched films / played football ## talked and played the guitar
+@end
+@listen
+I hadn't seen my home town for almost thirty years, so last month I went back. It has changed beyond recognition. The old factory is now a shopping centre, and there's a motorway where our football field used to be. I felt a bit sad, to be honest.
+@q ## How long had the speaker been away? ## almost thirty years / three years / thirteen years ## almost thirty years
+@q ## What is the old factory now? ## a shopping centre / a football field / a museum ## a shopping centre
+@q ## How did the speaker feel? ## a bit sad / very happy / angry ## a bit sad
+@end
+@listen
+My grandma is eighty-five, but she really keeps up with the times. She has a smartphone, she video-calls us every Sunday and she even sells her old books online. Last week she asked me how to start a podcast!
+@q ## How often does the grandmother video-call the family? ## every Sunday / every day / once a month ## every Sunday
+@q ## What did she ask last week? ## how to start a podcast / how to buy a smartphone / how to sell books ## how to start a podcast
+@end
+@listen
+We were having a picnic in the park when it suddenly started to rain. Everybody ran under a big tree, and that's where I started talking to a young man with a funny umbrella. Five years later, he's my husband.
+@q ## What were they doing when it started to rain? ## having a picnic / playing football / walking the dog ## having a picnic
+@q ## What was special about the young man? ## He had a funny umbrella. / He was wearing a hat. / He was very tall. ## He had a funny umbrella.
+@end
+@listen
+By the time I was thirty, I had lived in four countries and changed jobs six times. Then I met my wife, and everything changed. We settled down in a small town near Olomouc, started a family and I've been working at the same school for ten years now.
+@q ## How many countries had the speaker lived in by the age of thirty? ## four / six / ten ## four
+@q ## Where does the speaker work now? ## at a school / in a bank / in a shop ## at a school
+@end

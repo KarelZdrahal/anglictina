@@ -1,0 +1,102 @@
+#Past perfect and time linkers|Předminulý čas a časové spojky
+choose ## When we got to the cinema, the film ___ (had already started/already starts). ## had already started
+choose ## By the time I arrived, everyone ___ (had gone/goes) home. ## had gone
+choose ## She was nervous because she ___ (had never flown/never flies) before. ## had never flown
+choose ## I didn't recognise him because he ___ (had changed/has changed) so much. ## had changed
+choose ## We were hungry because we ___ (hadn't eaten/don't eat) all day. ## hadn't eaten
+choose ## By the time she was thirty, she ___ (had lived/has lived) in five countries. ## had lived
+choose ## When I phoned, he ___ (had just left/just leaves). ## had just left
+choose ## The streets were wet because it ___ (had rained/has rained) all night. ## had rained
+choose ## I was tired because I ___ (had worked/have worked) a twelve-hour shift. ## had worked
+choose ## They sold the house that they ___ (had built/have built) together. ## had built
+choose ## By the time the police arrived, the thieves ___ (had escaped/escape). ## had escaped
+choose ## I ___ (had never seen/have never seen) the sea until I was twelve. ## had never seen
+choose ## When I met Pavel, he ___ (had already started/already starts) a family. ## had already started
+choose ## She couldn't pay because she ___ (had lost/has lost) her wallet. ## had lost
+choose ## He told me that he ___ (had moved/has moved) to Ostrava the year before. ## had moved
+choose ## We were late because we ___ (had missed/have missed) the bus. ## had missed
+choose ## By the time I got to the shop, it ___ (had closed/closes). ## had closed
+choose ## She was happy because she ___ (had passed/has passed) all her exams. ## had passed
+choose ## ___ (Had you ever been/Have you ever been) abroad before you moved to Ireland? ## Had you ever been
+choose ## The garden looked beautiful because my dad ___ (had planted/has planted) new flowers. ## had planted
+choose ## As soon as she ___ (heard/had been hearing) the news, she called her mum. ## heard
+choose ## As soon as I ___ (got/am getting) home, I took a hot shower. ## got
+choose ## As soon as they ___ (finished/finishing) university, they got married. ## finished
+choose ## As soon as the film ended, we ___ (went/had gone) home. ## went
+choose ## As soon as he ___ (saw/had been seeing) her, he fell in love. ## saw
+choose ## ___ (By the time/As long) we got there, the party was over. ## By the time
+choose ## ___ (As soon as/As far as) I opened the door, the dog ran out. ## As soon as
+choose ## I had finished my homework ___ (before/until) my parents came home. ## before
+choose ## ___ (After/Until) she had left school, she worked in a shop. ## After
+choose ## By the time I was eighteen, I ___ (had left/leave) home. ## had left
+choose ## When I arrived, she ___ (had left/has left), so I didn't see her. ## had left
+choose ## I didn't want to see the film because I ___ (had already seen/already see) it. ## had already seen
+choose ## They ___ (had been/have been) married for ten years when they had their first child. ## had been
+choose ## He was out of breath because he ___ (had been running/has been running). ## had been running
+choose ## My eyes were tired because I ___ (had been reading/have been reading) for hours. ## had been reading
+choose ## She didn't come to the party because she ___ (hadn't been invited/hasn't been invited). ## hadn't been invited
+choose ## We ___ (had hardly sat/have hardly sat) down when the phone rang. ## had hardly sat
+choose ## I realised that I ___ (had left/have left) my keys in the office. ## had left
+choose ## It was the first time I ___ (had driven/have driven) on the left. ## had driven
+choose ## He looked back on everything he ___ (had achieved/has achieved). ## had achieved
+choose ## When she came of age, she ___ (had already lived/already lives) abroad for a year. ## had already lived
+error ## When we arrived, the film already started. ## When we arrived, the film had already started.
+error ## By the time I got home, my wife has gone to bed. ## By the time I got home, my wife had gone to bed.
+error ## I was hungry because I didn't eat anything since breakfast. ## I was hungry because I hadn't eaten anything since breakfast. | I was hungry because I had not eaten anything since breakfast.
+error ## She had never flew before her trip to Japan. ## She had never flown before her trip to Japan.
+error ## As soon as I had been getting home, I went to bed. ## As soon as I got home, I went to bed. | As soon as I had got home, I went to bed.
+error ## By the time we had arrived, the shop closed. ## By the time we arrived, the shop had closed.
+error ## He told me he has lost his job the week before. ## He told me he had lost his job the week before.
+error ## I didn't recognise her because she has changed a lot. ## I didn't recognise her because she had changed a lot.
+error ## We had went to bed when the phone rang. ## We had gone to bed when the phone rang.
+error ## They hadn't saw each other for twenty years. ## They hadn't seen each other for twenty years. | They had not seen each other for twenty years.
+error ## When I met him, he already finished university. ## When I met him, he had already finished university.
+error ## I was walking home when I was meeting an old friend. ## I was walking home when I met an old friend.
+error ## While I was cooking, the phone was ringing. ## While I was cooking, the phone rang.
+error ## She was knowing the answer, but she didn't say anything. ## She knew the answer, but she didn't say anything.
+error ## When I was a child, I was having a dog called Rex. ## When I was a child, I had a dog called Rex.
+error ## I was meeting my husband in 2010. ## I met my husband in 2010.
+error ## What did you do when I called you last night? ## What were you doing when I called you last night?
+error ## While I walked home, it started to rain. ## While I was walking home, it started to rain.
+error ## They were getting married in 2015 and moved to Brno. ## They got married in 2015 and moved to Brno.
+error ## Did you went to university? ## Did you go to university?
+error ## She didn't wanted to leave home. ## She didn't want to leave home.
+error ## Where did you grew up? ## Where did you grow up?
+error ## I leaved home when I was nineteen. ## I left home when I was nineteen.
+error ## We was watching TV when the lights went out. ## We were watching TV when the lights went out.
+error ## He were sleeping when the alarm went off. ## He was sleeping when the alarm went off.
+error ## My parents meeted at a dance. ## My parents met at a dance.
+error ## I fell asleep while the film. ## I fell asleep during the film.
+error ## He hurt his leg during he was playing football. ## He hurt his leg while he was playing football.
+error ## She come of age in 2001. ## She came of age in 2001.
+error ## When I look back of my childhood, I feel happy. ## When I look back on my childhood, I feel happy.
+order ## had / the / film / started / already ## The film had already started.
+order ## she / had / never / flown / before ## She had never flown before.
+order ## we / hadn't / eaten / all / day ## We hadn't eaten all day.
+order ## everyone / had / left ## Everyone had left.
+order ## they / had / gone / home ## They had gone home.
+order ## he / had / lost / his / wallet ## He had lost his wallet.
+order ## I / was / reading / a / book ## I was reading a book.
+order ## we / were / having / dinner ## We were having dinner.
+order ## was / she / sleeping ## Was she sleeping?
+order ## where / did / your / parents / meet ## Where did your parents meet?
+order ## when / did / you / leave / home ## When did you leave home?
+order ## where / did / you / grow / up ## Where did you grow up?
+order ## what / were / you / doing / at / midnight ## What were you doing at midnight?
+order ## it / was / raining / outside ## It was raining outside.
+order ## they / started / a / family / young ## They started a family young.
+order ## she / went / through / a / hard / time ## She went through a hard time.
+order ## it / was / a / turning / point ## It was a turning point.
+order ## he / made / a / fresh / start / abroad ## He made a fresh start abroad.
+order ## I / often / look / back / on / those / days ## I often look back on those days.
+order ## it's / time / to / move / on ## It's time to move on.
+order ## she / had / a / strict / upbringing ## She had a strict upbringing.
+order ## she / has / come / of / age ## She has come of age.
+order ## did / you / enjoy / school ## Did you enjoy school?
+order ## I / didn't / know / him / then ## I didn't know him then.
+order ## the / sun / was / shining ## The sun was shining.
+order ## who / were / you / talking / to ## Who were you talking to?
+order ## had / you / met / her / before ## Had you met her before?
+order ## the / shop / had / closed ## The shop had closed.
+order ## she / was / born / in / Brno ## She was born in Brno.
+order ## I / didn't / go / to / university ## I didn't go to university.

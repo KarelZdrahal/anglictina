@@ -1,0 +1,603 @@
+{
+"id": "L04-c_vocab",
+"lesson": "L04",
+"topic": "Life stories – vocabulary",
+"topic_cz": "Životní příběhy – slovní zásoba",
+"level": "B1",
+"exercises": [
+{
+"id": "L04-c_vocab-001",
+"type": "choose",
+"q": "After the divorce she moved to Brno to make a fresh ___ (start/beginning).",
+"a": "start"
+},
+{
+"id": "L04-c_vocab-002",
+"type": "choose",
+"q": "He sold everything and went to Australia to ___ (make/do) a fresh start.",
+"a": "make"
+},
+{
+"id": "L04-c_vocab-003",
+"type": "choose",
+"q": "Moving to a new city was a chance to make a ___ (fresh/new) start.",
+"a": "fresh"
+},
+{
+"id": "L04-c_vocab-004",
+"type": "choose",
+"q": "In many countries you come of ___ (age/adult) at eighteen.",
+"a": "age"
+},
+{
+"id": "L04-c_vocab-005",
+"type": "choose",
+"q": "She ___ (came/went) of age in 1989, the year of the revolution.",
+"a": "came"
+},
+{
+"id": "L04-c_vocab-006",
+"type": "choose",
+"q": "When you come of age, you can ___ (vote/retire) in elections.",
+"a": "vote"
+},
+{
+"id": "L04-c_vocab-007",
+"type": "choose",
+"q": "Losing his job was a ___ (turning/changing) point in his life.",
+"a": "turning"
+},
+{
+"id": "L04-c_vocab-008",
+"type": "choose",
+"q": "Meeting my wife was the biggest turning ___ (point/moment) of my life.",
+"a": "point"
+},
+{
+"id": "L04-c_vocab-009",
+"type": "choose",
+"q": "The 1989 revolution was a turning point in Czech ___ (history/age).",
+"a": "history"
+},
+{
+"id": "L04-c_vocab-010",
+"type": "choose",
+"q": "Getting my first job was an important ___ (milestone/millstone).",
+"a": "milestone"
+},
+{
+"id": "L04-c_vocab-011",
+"type": "choose",
+"q": "A child's first word is a big ___ (milestone/turning) for the parents.",
+"a": "milestone"
+},
+{
+"id": "L04-c_vocab-012",
+"type": "choose",
+"q": "Our fiftieth wedding anniversary was a real ___ (milestone/milepost).",
+"a": "milestone"
+},
+{
+"id": "L04-c_vocab-013",
+"type": "choose",
+"q": "They want to buy a house before they ___ (start/make) a family.",
+"a": "start"
+},
+{
+"id": "L04-c_vocab-014",
+"type": "choose",
+"q": "Many couples start a ___ (family/home) in their early thirties.",
+"a": "family"
+},
+{
+"id": "L04-c_vocab-015",
+"type": "choose",
+"q": "When did you decide to start a ___ (family/child)?",
+"a": "family"
+},
+{
+"id": "L04-c_vocab-016",
+"type": "choose",
+"q": "I ___ (left/went) home when I was nineteen and moved to Prague.",
+"a": "left"
+},
+{
+"id": "L04-c_vocab-017",
+"type": "choose",
+"q": "Most young people in Italy leave ___ (home/house) quite late.",
+"a": "home"
+},
+{
+"id": "L04-c_vocab-018",
+"type": "choose",
+"q": "It was hard for my mum when I left ___ (home/house).",
+"a": "home"
+},
+{
+"id": "L04-c_vocab-019",
+"type": "choose",
+"q": "When I look back ___ (on/at) my school days, I feel lucky.",
+"a": "on"
+},
+{
+"id": "L04-c_vocab-020",
+"type": "choose",
+"q": "She often looks ___ (back/behind) on her years in Paris.",
+"a": "back"
+},
+{
+"id": "L04-c_vocab-021",
+"type": "choose",
+"q": "I ___ (look/see) back on that summer as the happiest time of my life.",
+"a": "look"
+},
+{
+"id": "L04-c_vocab-022",
+"type": "choose",
+"q": "She had a strict ___ (upbringing/bringing up) in a small village.",
+"a": "upbringing"
+},
+{
+"id": "L04-c_vocab-023",
+"type": "choose",
+"q": "My parents gave me a very happy ___ (upbringing/education at home).",
+"a": "upbringing"
+},
+{
+"id": "L04-c_vocab-024",
+"type": "choose",
+"q": "His religious ___ (upbringing/upgrowing) influenced his whole life.",
+"a": "upbringing"
+},
+{
+"id": "L04-c_vocab-025",
+"type": "choose",
+"q": "It was a hard year, but it's time to ___ (move/go) on.",
+"a": "move"
+},
+{
+"id": "L04-c_vocab-026",
+"type": "choose",
+"q": "After the breakup, it took her months to move ___ (on/off).",
+"a": "on"
+},
+{
+"id": "L04-c_vocab-027",
+"type": "choose",
+"q": "Let's forget about the argument and ___ (move on/move in).",
+"a": "move on"
+},
+{
+"id": "L04-c_vocab-028",
+"type": "choose",
+"q": "He went ___ (through/across) a hard time after his father died.",
+"a": "through"
+},
+{
+"id": "L04-c_vocab-029",
+"type": "choose",
+"q": "We went through a ___ (hard/hardly) time when the factory closed.",
+"a": "hard"
+},
+{
+"id": "L04-c_vocab-030",
+"type": "choose",
+"q": "Everyone goes through a difficult ___ (time/hour) sometimes.",
+"a": "time"
+},
+{
+"id": "L04-c_vocab-031",
+"type": "choose",
+"q": "A person who becomes an adult ___ (comes of age/leaves home).",
+"a": "comes of age"
+},
+{
+"id": "L04-c_vocab-032",
+"type": "choose",
+"q": "An important event in your life is ___ (a milestone/an upbringing).",
+"a": "a milestone"
+},
+{
+"id": "L04-c_vocab-033",
+"type": "choose",
+"q": "The moment when everything changes is ___ (a turning point/a fresh start).",
+"a": "a turning point"
+},
+{
+"id": "L04-c_vocab-034",
+"type": "choose",
+"q": "The way your parents raise you is your ___ (upbringing/milestone).",
+"a": "upbringing"
+},
+{
+"id": "L04-c_vocab-035",
+"type": "choose",
+"q": "If you start again in a new place, you ___ (make a fresh start/look back on).",
+"a": "make a fresh start"
+},
+{
+"id": "L04-c_vocab-036",
+"type": "choose",
+"q": "If you stop thinking about a bad experience, you ___ (move on/start a family).",
+"a": "move on"
+},
+{
+"id": "L04-c_vocab-037",
+"type": "choose",
+"q": "If you have your first child, you ___ (start a family/come of age).",
+"a": "start a family"
+},
+{
+"id": "L04-c_vocab-038",
+"type": "choose",
+"q": "If you move out of your parents' house, you ___ (leave home/move on).",
+"a": "leave home"
+},
+{
+"id": "L04-c_vocab-039",
+"type": "choose",
+"q": "If you remember the past, you ___ (look back on it/go through it).",
+"a": "look back on it"
+},
+{
+"id": "L04-c_vocab-040",
+"type": "choose",
+"q": "If you have many problems for a long time, you ___ (go through a hard time/make a fresh start).",
+"a": "go through a hard time"
+},
+{
+"id": "L04-c_vocab-041",
+"type": "choose",
+"q": "I used to love cartoons, but I grew ___ (out of/up of) them.",
+"a": "out of"
+},
+{
+"id": "L04-c_vocab-042",
+"type": "choose",
+"q": "These shoes are too small – she has ___ (grown out of/grown up from) them.",
+"a": "grown out of"
+},
+{
+"id": "L04-c_vocab-043",
+"type": "choose",
+"q": "Most children grow out of their fear of the ___ (dark/darkly).",
+"a": "dark"
+},
+{
+"id": "L04-c_vocab-044",
+"type": "choose",
+"q": "This song really ___ (brings/takes) back memories of my school days.",
+"a": "brings"
+},
+{
+"id": "L04-c_vocab-045",
+"type": "choose",
+"q": "Looking at old photos brings back ___ (memories/remembers).",
+"a": "memories"
+},
+{
+"id": "L04-c_vocab-046",
+"type": "choose",
+"q": "The smell of fresh bread brings ___ (back/up) memories of my grandma's kitchen.",
+"a": "back"
+},
+{
+"id": "L04-c_vocab-047",
+"type": "choose",
+"q": "My grandad is always talking about the good old ___ (days/day).",
+"a": "days"
+},
+{
+"id": "L04-c_vocab-048",
+"type": "choose",
+"q": "In the good ___ (old/older) days, people knew all their neighbours.",
+"a": "old"
+},
+{
+"id": "L04-c_vocab-049",
+"type": "choose",
+"q": "Paper maps are becoming a thing of the ___ (past/history).",
+"a": "past"
+},
+{
+"id": "L04-c_vocab-050",
+"type": "choose",
+"q": "Phone boxes are now a ___ (thing/stuff) of the past.",
+"a": "thing"
+},
+{
+"id": "L04-c_vocab-051",
+"type": "choose",
+"q": "My home town has changed beyond ___ (recognition/recognise).",
+"a": "recognition"
+},
+{
+"id": "L04-c_vocab-052",
+"type": "choose",
+"q": "The city centre has ___ (changed/turned) beyond recognition since the 1990s.",
+"a": "changed"
+},
+{
+"id": "L04-c_vocab-053",
+"type": "choose",
+"q": "My parents try hard to keep up with the ___ (times/time).",
+"a": "times"
+},
+{
+"id": "L04-c_vocab-054",
+"type": "choose",
+"q": "Old companies that don't keep ___ (up/on) with the times often disappear.",
+"a": "up"
+},
+{
+"id": "L04-c_vocab-055",
+"type": "choose",
+"q": "I sometimes feel ___ (nostalgic/nostalgia) about my student years.",
+"a": "nostalgic"
+},
+{
+"id": "L04-c_vocab-056",
+"type": "choose",
+"q": "Do you ever feel nostalgic ___ (about/on) your childhood?",
+"a": "about"
+},
+{
+"id": "L04-c_vocab-057",
+"type": "choose",
+"q": "Back in the ___ (day/days ago), we didn't have mobile phones.",
+"a": "day"
+},
+{
+"id": "L04-c_vocab-058",
+"type": "choose",
+"q": "___ (Back/Before) in the day, everyone in our street knew each other.",
+"a": "Back"
+},
+{
+"id": "L04-c_vocab-059",
+"type": "choose",
+"q": "After the renovation, the square looks like a ___ (different/difference) place.",
+"a": "different"
+},
+{
+"id": "L04-c_vocab-060",
+"type": "choose",
+"q": "With new shops and cafés, the street looks ___ (like/as) a different place.",
+"a": "like"
+},
+{
+"id": "L04-c_vocab-061",
+"type": "choose",
+"q": "Something that doesn't exist any more is ___ (a thing of the past/the good old days).",
+"a": "a thing of the past"
+},
+{
+"id": "L04-c_vocab-062",
+"type": "choose",
+"q": "A place that has changed completely has ___ (changed beyond recognition/kept up with the times).",
+"a": "changed beyond recognition"
+},
+{
+"id": "L04-c_vocab-063",
+"type": "choose",
+"q": "If you are too old for a toy, you have ___ (grown out of it/brought it back).",
+"a": "grown out of it"
+},
+{
+"id": "L04-c_vocab-064",
+"type": "choose",
+"q": "If a photo makes you remember the past, it ___ (brings back memories/looks like a different place).",
+"a": "brings back memories"
+},
+{
+"id": "L04-c_vocab-065",
+"type": "choose",
+"q": "If you use modern technology, you ___ (keep up with the times/grow out of it).",
+"a": "keep up with the times"
+},
+{
+"id": "L04-c_vocab-066",
+"type": "choose",
+"q": "A time in the past that people remember fondly is ___ (the good old days/a turning point).",
+"a": "the good old days"
+},
+{
+"id": "L04-c_vocab-067",
+"type": "choose",
+"q": "When you miss the past and feel a bit sad, you ___ (feel nostalgic/move on).",
+"a": "feel nostalgic"
+},
+{
+"id": "L04-c_vocab-068",
+"type": "choose",
+"q": "\"In the past\" in informal English is ___ (back in the day/by the time).",
+"a": "back in the day"
+},
+{
+"id": "L04-c_vocab-069",
+"type": "choose",
+"q": "Grandma tells stories about her ___ (childhood/childish) every Sunday.",
+"a": "childhood"
+},
+{
+"id": "L04-c_vocab-070",
+"type": "choose",
+"q": "They got ___ (married/marriage) in a small church in 1975.",
+"a": "married"
+},
+{
+"id": "L04-c_vocab-071",
+"type": "choose",
+"q": "My grandparents ___ (celebrated/remembered) their golden wedding last year.",
+"a": "celebrated"
+},
+{
+"id": "L04-c_vocab-072",
+"type": "choose",
+"q": "He ___ (retired/resigned) at sixty-five after forty years at the same company.",
+"a": "retired"
+},
+{
+"id": "L04-c_vocab-073",
+"type": "choose",
+"q": "She ___ (settled/sat) down in a quiet village and opened a bakery.",
+"a": "settled"
+},
+{
+"id": "L04-c_vocab-074",
+"type": "gap",
+"q": "After the bankruptcy he moved abroad to make a fresh _____.",
+"a": "start"
+},
+{
+"id": "L04-c_vocab-075",
+"type": "gap",
+"q": "In the Czech Republic you come of _____ at eighteen.",
+"a": "age"
+},
+{
+"id": "L04-c_vocab-076",
+"type": "gap",
+"q": "Moving to London was a turning _____ in her career.",
+"a": "point"
+},
+{
+"id": "L04-c_vocab-077",
+"type": "gap",
+"q": "Finishing university was an important _____ for me.",
+"a": "milestone"
+},
+{
+"id": "L04-c_vocab-078",
+"type": "gap",
+"q": "They got married and started a _____ soon after.",
+"a": "family"
+},
+{
+"id": "L04-c_vocab-079",
+"type": "gap",
+"q": "I left _____ at nineteen and never went back.",
+"a": "home"
+},
+{
+"id": "L04-c_vocab-080",
+"type": "gap",
+"q": "When I look _____ on my life, I don't regret anything.",
+"a": "back"
+},
+{
+"id": "L04-c_vocab-081",
+"type": "gap",
+"q": "She had a very strict _____ – she had to be home by eight.",
+"a": "upbringing"
+},
+{
+"id": "L04-c_vocab-082",
+"type": "gap",
+"q": "Forget about him. It's time to move _____.",
+"a": "on"
+},
+{
+"id": "L04-c_vocab-083",
+"type": "gap",
+"q": "They went _____ a hard time when their son was ill.",
+"a": "through"
+},
+{
+"id": "L04-c_vocab-084",
+"type": "gap",
+"q": "I loved dolls as a child, but I soon grew _____ of them.",
+"a": "out"
+},
+{
+"id": "L04-c_vocab-085",
+"type": "gap",
+"q": "That old song brings _____ so many memories.",
+"a": "back"
+},
+{
+"id": "L04-c_vocab-086",
+"type": "gap",
+"q": "My dad always talks about the good old _____.",
+"a": "days"
+},
+{
+"id": "L04-c_vocab-087",
+"type": "gap",
+"q": "Cash is slowly becoming a thing of the _____.",
+"a": "past"
+},
+{
+"id": "L04-c_vocab-088",
+"type": "gap",
+"q": "Our village has changed beyond _____.",
+"a": "recognition"
+},
+{
+"id": "L04-c_vocab-089",
+"type": "gap",
+"q": "It's not easy for older people to keep up with the _____.",
+"a": "times"
+},
+{
+"id": "L04-c_vocab-090",
+"type": "gap",
+"q": "I feel _____ about the summers I spent at my grandma's.",
+"a": "nostalgic"
+},
+{
+"id": "L04-c_vocab-091",
+"type": "gap",
+"q": "Back in the _____, we wrote letters instead of emails.",
+"a": "day"
+},
+{
+"id": "L04-c_vocab-092",
+"type": "gap",
+"q": "With new paint, the old school looks like a _____ place.",
+"a": "different"
+},
+{
+"id": "L04-c_vocab-093",
+"type": "gap",
+"q": "She had a happy childhood and a loving _____ (bring up).",
+"a": "upbringing"
+},
+{
+"id": "L04-c_vocab-094",
+"type": "gap",
+"q": "The first moon landing was a _____ (mile) in human history.",
+"a": "milestone"
+},
+{
+"id": "L04-c_vocab-095",
+"type": "gap",
+"q": "Losing my job turned out to be a _____ (turn) point.",
+"a": "turning"
+},
+{
+"id": "L04-c_vocab-096",
+"type": "gap",
+"q": "He felt very _____ (nostalgia) when he visited his old school.",
+"a": "nostalgic"
+},
+{
+"id": "L04-c_vocab-097",
+"type": "gap",
+"q": "The town has changed so much that it's beyond _____ (recognise).",
+"a": "recognition"
+},
+{
+"id": "L04-c_vocab-098",
+"type": "gap",
+"q": "Their _____ (marry) lasted sixty years.",
+"a": "marriage"
+},
+{
+"id": "L04-c_vocab-099",
+"type": "gap",
+"q": "He spent his _____ (child) on a farm in South Bohemia.",
+"a": "childhood"
+}
+]
+}

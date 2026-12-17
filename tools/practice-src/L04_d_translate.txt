@@ -1,0 +1,63 @@
+#Translation|Překlad
+tr ## Když zazvonil telefon, sprchoval jsem se. ## I was having a shower when the phone rang. | When the phone rang, I was having a shower. | I was taking a shower when the phone rang. | When the phone rang, I was taking a shower.
+tr ## Moji rodiče se seznámili v roce 1985. ## My parents met in 1985. | My parents met each other in 1985.
+tr ## Z domova jsem odešel v devatenácti. ## I left home at nineteen. | I left home when I was nineteen. | I left home at 19.
+tr ## Co jsi dělal včera v osm večer? ## What were you doing at eight o'clock last night? | What were you doing at eight last night? | What were you doing yesterday at eight p.m.? | What were you doing at 8 p.m. yesterday?
+tr ## Když jsme přijeli, všichni tancovali. ## When we arrived, everyone was dancing. | When we arrived, everybody was dancing.
+tr ## Zatímco jsem čekal na autobus, začalo pršet. ## While I was waiting for the bus, it started to rain. | While I was waiting for the bus, it started raining. | It started to rain while I was waiting for the bus.
+tr ## Zlomila si nohu, když lyžovala v Alpách. ## She broke her leg when she was skiing in the Alps. | She broke her leg while she was skiing in the Alps. | She broke her leg while skiing in the Alps.
+tr ## Znal jsem ho dobře ze školy. ## I knew him well from school.
+tr ## Když jsem byl malý, měli jsme psa. ## When I was little, we had a dog. | When I was a child, we had a dog. | When I was small, we had a dog.
+tr ## Nešel jsem na večírek, protože jsem byl nemocný. ## I didn't go to the party because I was ill. | I didn't go to the party because I was sick. | I did not go to the party because I was ill.
+tr ## Kde jsi vyrůstal? ## Where did you grow up?
+tr ## Vzali se v roce 2014. ## They got married in 2014.
+tr ## Když jsem přišel domů, manžel vařil večeři. ## When I got home, my husband was cooking dinner. | When I came home, my husband was cooking dinner.
+tr ## Usnula u filmu. ## She fell asleep during the film. | She fell asleep while watching the film. | She fell asleep during the movie.
+tr ## Promiň, nedával jsem pozor. ## Sorry, I wasn't paying attention. | Sorry, I wasn't listening.
+tr ## Když jsme dorazili do kina, film už začal. ## When we got to the cinema, the film had already started. | When we arrived at the cinema, the film had already started.
+tr ## Než jsem přišel domů, žena už šla spát. ## By the time I got home, my wife had gone to bed. | By the time I came home, my wife had gone to bed. | By the time I got home, my wife had already gone to bed.
+tr ## Měli jsme hlad, protože jsme celý den nejedli. ## We were hungry because we hadn't eaten all day. | We were hungry because we had not eaten all day.
+tr ## Byla nervózní, protože předtím nikdy neletěla. ## She was nervous because she had never flown before.
+tr ## Jakmile se to dozvěděla, zavolala mámě. ## As soon as she heard the news, she called her mum. | As soon as she found out, she called her mum. | As soon as she heard, she called her mum. | As soon as she heard the news, she called her mom.
+tr ## Nepoznal jsem ho, protože se hodně změnil. ## I didn't recognise him because he had changed a lot. | I didn't recognize him because he had changed a lot. | I didn't recognise him because he'd changed a lot.
+tr ## Do třiceti let žila v pěti zemích. ## By the time she was thirty, she had lived in five countries. | By the age of thirty, she had lived in five countries.
+tr ## Jakmile jsem přišel domů, osprchoval jsem se. ## As soon as I got home, I had a shower. | As soon as I got home, I took a shower. | As soon as I came home, I had a shower.
+tr ## Než přijela policie, zloději utekli. ## By the time the police arrived, the thieves had escaped. | By the time the police arrived, the thieves had run away.
+tr ## Uvědomil jsem si, že jsem nechal klíče v kanceláři. ## I realised that I had left my keys in the office. | I realized that I had left my keys in the office. | I realised I'd left my keys in the office. | I realised that I'd left my keys in the office.
+tr ## Po rozvodu chtěla začít znovu. ## After the divorce she wanted to make a fresh start. | After the divorce, she wanted to make a fresh start.
+tr ## Odstěhoval se do Kanady, aby začal nanovo. ## He moved to Canada to make a fresh start.
+tr ## V osmnácti člověk dosáhne plnoletosti. ## You come of age at eighteen. | People come of age at eighteen.
+tr ## To byl zlom v mém životě. ## That was a turning point in my life. | It was a turning point in my life.
+tr ## Ztráta práce byla zlomem v jeho životě. ## Losing his job was a turning point in his life.
+tr ## Promoce byla důležitým milníkem. ## Graduation was an important milestone. | My graduation was an important milestone.
+tr ## Chtějí založit rodinu. ## They want to start a family.
+tr ## Před založením rodiny si chtějí koupit dům. ## They want to buy a house before they start a family. | They want to buy a house before starting a family.
+tr ## Když se ohlédnu za školními lety, cítím se šťastný. ## When I look back on my school days, I feel happy. | When I look back on my school years, I feel happy.
+tr ## Měla přísnou výchovu. ## She had a strict upbringing.
+tr ## Je čas jít dál. ## It's time to move on. | It is time to move on.
+tr ## Po smrti otce procházel těžkým obdobím. ## He went through a hard time after his father died. | After his father died, he went through a hard time. | He went through a hard time after his father's death.
+tr ## Procházíme teď těžkým obdobím. ## We're going through a hard time now. | We are going through a hard time now. | We're going through a hard time at the moment.
+tr ## Z kreslených filmů jsem vyrostl. ## I grew out of cartoons.
+tr ## Ta písnička mi připomíná školní léta. ## That song brings back memories of my school days. | This song brings back memories of my school days. | That song brings back memories of my school years.
+tr ## Můj děda pořád mluví o starých dobrých časech. ## My grandad is always talking about the good old days. | My grandpa is always talking about the good old days. | My grandfather always talks about the good old days.
+tr ## Papírové mapy jsou minulostí. ## Paper maps are a thing of the past.
+tr ## Naše město se změnilo k nepoznání. ## Our town has changed beyond recognition. | Our city has changed beyond recognition.
+tr ## Moji rodiče se snaží držet krok s dobou. ## My parents try to keep up with the times. | My parents are trying to keep up with the times.
+tr ## Někdy nostalgicky vzpomínám na studentská léta. ## I sometimes feel nostalgic about my student years. | Sometimes I feel nostalgic about my student years. | I sometimes feel nostalgic about my student days.
+tr ## Kdysi jsme neměli mobilní telefony. ## Back in the day, we didn't have mobile phones. | Back in the day we didn't have mobile phones.
+tr ## Po rekonstrukci vypadá náměstí jako úplně jiné místo. ## After the renovation, the square looks like a different place. | After the renovation the square looks like a different place.
+tr ## Narodila se v Brně. ## She was born in Brno.
+tr ## Děda odešel do důchodu v roce 2005. ## My grandad retired in 2005. | Grandad retired in 2005. | My grandfather retired in 2005.
+tr ## Seznámil se se svou ženou, když pracoval v Německu. ## He met his wife when he was working in Germany. | He met his wife while he was working in Germany. | He met his wife while working in Germany.
+tr ## Když jsem se probudil, svítilo slunce. ## When I woke up, the sun was shining.
+tr ## Spali jste, když jsem volal? ## Were you sleeping when I called? | Were you asleep when I called?
+tr ## Pršelo, když jste odcházeli? ## Was it raining when you left?
+tr ## Nečekali jsme návštěvu. ## We weren't expecting visitors. | We weren't expecting guests. | We were not expecting visitors.
+tr ## Na univerzitu jsem nešel. ## I didn't go to university. | I did not go to university.
+tr ## Jak se tvoji rodiče seznámili? ## How did your parents meet?
+tr ## Kdy jsi odešel z domova? ## When did you leave home?
+tr ## Ten film jsem už viděl, tak jsem nechtěl jít. ## I had already seen the film, so I didn't want to go. | I'd already seen the film, so I didn't want to go.
+tr ## Byli unavení, protože celou noc pracovali. ## They were tired because they had worked all night. | They were tired because they had been working all night.
+tr ## Bylo to poprvé, co jsem řídil vlevo. ## It was the first time I had driven on the left. | It was the first time I'd driven on the left.
+tr ## Do osmnácti jsem už odešel z domova. ## By the time I was eighteen, I had left home. | By the time I was eighteen, I'd left home.
+tr ## Jako dítě jsem chtěl být pilotem. ## As a child, I wanted to be a pilot. | When I was a child, I wanted to be a pilot. | As a child I wanted to be a pilot.

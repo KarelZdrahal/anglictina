@@ -1,0 +1,524 @@
+{
+ "id": "L04",
+ "week": 4,
+ "date": "2026-12-17",
+ "level": "B1+",
+ "title_en": "Life stories",
+ "title_cz": "Životní příběhy",
+ "grammar_focus": "Opakování: past simple vs past continuous; nové: past perfect, by the time, as soon as",
+ "grammar_html": "<p>• ukončený děj, události za sebou<br><i>I <b>left</b> home at 19 and <b>moved</b> to Prague.</i><br>děj probíhající v určitém okamžiku, pozadí příběhu<br><i>At ten o'clock I <b>was studying</b>.</i></p><tr><td colspan='2'><b>when</b> + krátký děj, <b>while / as</b> + delší děj: <i>I <b>was walking</b> home <b>when</b> I <b>met</b> her.</i> <i><b>While</b> we <b>were living</b> in Brno, our son <b>was born</b>.</i></p><p>Stavová slovesa (<i>know, want, be</i>) mají i v pozadí past simple: <i>I <b>knew</b> him well.</i> ✗ <i>I was knowing him.</i></p>",
+ "audio": "lessons/L04.mp3",
+ "pdf": "lessons/L04.pdf",
+ "vocab": [
+  {
+   "id": "L04-make-a-fresh-start",
+   "en": "make a fresh start",
+   "cz": "začít znovu, začít s čistým štítem",
+   "ipa": "meɪk ə freʃ stɑːt",
+   "ex": "After the divorce she moved to Brno to make a fresh start."
+  },
+  {
+   "id": "L04-come-of-age",
+   "en": "come of age",
+   "cz": "dospět, dosáhnout plnoletosti",
+   "ipa": "kʌm əv eɪdʒ",
+   "ex": "In many countries you come of age at eighteen."
+  },
+  {
+   "id": "L04-a-turning-point",
+   "en": "a turning point",
+   "cz": "zlom, zlomový okamžik",
+   "ipa": "ə ˈtɜːnɪŋ pɔɪnt",
+   "ex": "Losing his job was a turning point in his life."
+  },
+  {
+   "id": "L04-a-milestone",
+   "en": "a milestone",
+   "cz": "milník",
+   "ipa": "ə ˈmaɪlstəʊn",
+   "ex": "Getting my first job was an important milestone."
+  },
+  {
+   "id": "L04-start-a-family",
+   "en": "start a family",
+   "cz": "založit rodinu",
+   "ipa": "stɑːt ə ˈfæməli",
+   "ex": "They want to buy a house before they start a family."
+  },
+  {
+   "id": "L04-leave-home",
+   "en": "leave home",
+   "cz": "odejít z domova (osamostatnit se)",
+   "ipa": "liːv həʊm",
+   "ex": "I left home when I was nineteen and moved to Prague."
+  },
+  {
+   "id": "L04-look-back-on",
+   "en": "look back on",
+   "cz": "ohlédnout se za, vzpomínat na",
+   "ipa": "lʊk bæk ɒn",
+   "ex": "When I look back on my school days, I feel lucky."
+  },
+  {
+   "id": "L04-an-upbringing",
+   "en": "an upbringing",
+   "cz": "výchova (v dětství)",
+   "ipa": "ən ˈʌpbrɪŋɪŋ",
+   "ex": "She had a strict upbringing in a small village."
+  },
+  {
+   "id": "L04-move-on",
+   "en": "move on",
+   "cz": "jít dál, posunout se (v životě)",
+   "ipa": "muːv ɒn",
+   "ex": "It was a hard year, but it's time to move on."
+  },
+  {
+   "id": "L04-go-through-a-hard-time",
+   "en": "go through a hard time",
+   "cz": "procházet těžkým obdobím",
+   "ipa": "ɡəʊ θruː ə hɑːd taɪm",
+   "ex": "He went through a hard time after his father died."
+  },
+  {
+   "id": "L04-grow-out-of",
+   "en": "grow out of",
+   "cz": "vyrůst z (oblečení, zvyku, zájmu)",
+   "ipa": "ɡrəʊ aʊt əv",
+   "ex": "I used to love cartoons, but I grew out of them.",
+   "ext": true
+  },
+  {
+   "id": "L04-bring-back-memories",
+   "en": "bring back memories",
+   "cz": "vyvolat vzpomínky",
+   "ipa": "brɪŋ bæk ˈmeməriz",
+   "ex": "This song really brings back memories of my school days.",
+   "ext": true
+  },
+  {
+   "id": "L04-the-good-old-days",
+   "en": "the good old days",
+   "cz": "staré dobré časy",
+   "ipa": "ðə ɡʊd əʊld deɪz",
+   "ex": "My grandad is always talking about the good old days.",
+   "ext": true
+  },
+  {
+   "id": "L04-a-thing-of-the-past",
+   "en": "a thing of the past",
+   "cz": "minulost, něco, co už neexistuje",
+   "ipa": "ə θɪŋ əv ðə pɑːst",
+   "ex": "Paper maps are becoming a thing of the past.",
+   "ext": true
+  },
+  {
+   "id": "L04-change-beyond-recognition",
+   "en": "change beyond recognition",
+   "cz": "změnit se k nepoznání",
+   "ipa": "tʃeɪndʒ bɪˈjɒnd ˌrekəɡˈnɪʃn",
+   "ex": "My home town has changed beyond recognition.",
+   "ext": true
+  },
+  {
+   "id": "L04-keep-up-with-the-times",
+   "en": "keep up with the times",
+   "cz": "držet krok s dobou",
+   "ipa": "kiːp ʌp wɪð ðə taɪmz",
+   "ex": "My parents try hard to keep up with the times.",
+   "ext": true
+  },
+  {
+   "id": "L04-feel-nostalgic-about",
+   "en": "feel nostalgic about",
+   "cz": "nostalgicky vzpomínat na",
+   "ipa": "fiːl nɒˈstældʒɪk əˈbaʊt",
+   "ex": "I sometimes feel nostalgic about my student years.",
+   "ext": true
+  },
+  {
+   "id": "L04-back-in-the-day",
+   "en": "back in the day",
+   "cz": "kdysi, za starých časů",
+   "ipa": "bæk ɪn ðə deɪ",
+   "ex": "Back in the day, we didn't have mobile phones.",
+   "ext": true
+  },
+  {
+   "id": "L04-look-like-a-different-place",
+   "en": "look like a different place",
+   "cz": "vypadat jako úplně jiné místo",
+   "ipa": "lʊk laɪk ə ˈdɪfrənt pleɪs",
+   "ex": "After the renovation, the square looks like a different place.",
+   "ext": true
+  }
+ ],
+ "exercises": [
+  {
+   "id": "L04-e001",
+   "type": "choose",
+   "q": "She turned eighteen and could finally vote. → (a milestone / come of age / go through a hard time / move on)",
+   "a": "come of age"
+  },
+  {
+   "id": "L04-e002",
+   "type": "choose",
+   "q": "After the bankruptcy he moved to Canada and opened a new business. → (a milestone / an upbringing / make a fresh start / move on)",
+   "a": "make a fresh start"
+  },
+  {
+   "id": "L04-e003",
+   "type": "choose",
+   "q": "Meeting my wife changed everything in my life. → (a turning point / an upbringing / go through a hard time / move on)",
+   "a": "a turning point"
+  },
+  {
+   "id": "L04-e004",
+   "type": "choose",
+   "q": "My parents were very strict and I had to be home by eight. → (an upbringing / come of age / make a fresh start / start a family)",
+   "a": "an upbringing"
+  },
+  {
+   "id": "L04-e005",
+   "type": "choose",
+   "q": "We got married and had our first baby a year later. → (a milestone / an upbringing / go through a hard time / start a family)",
+   "a": "start a family"
+  },
+  {
+   "id": "L04-e006",
+   "type": "choose",
+   "q": "My graduation was one of the most important days of my life. → (a milestone / a turning point / come of age / make a fresh start)",
+   "a": "a milestone"
+  },
+  {
+   "id": "L04-e007",
+   "type": "choose",
+   "q": "The breakup was painful, but now I'm ready for something new. → (a turning point / come of age / move on / start a family)",
+   "a": "move on"
+  },
+  {
+   "id": "L04-e008",
+   "type": "choose",
+   "q": "Last year was really difficult: I lost my job and my dad was ill. → (a turning point / go through a hard time / make a fresh start / start a family)",
+   "a": "go through a hard time"
+  },
+  {
+   "id": "L04-e009",
+   "type": "choose",
+   "q": "I (was having / had) a shower when the phone rang, so I didn't answer it.",
+   "a": "was having"
+  },
+  {
+   "id": "L04-e010",
+   "type": "choose",
+   "q": "My parents (met / were meeting) in 1985 at a concert in Ostrava.",
+   "a": "met"
+  },
+  {
+   "id": "L04-e011",
+   "type": "choose",
+   "q": "While she (was studying / studied) in Vienna, she fell in love with a musician.",
+   "a": "was studying"
+  },
+  {
+   "id": "L04-e012",
+   "type": "choose",
+   "q": "We (were knowing / knew) each other very well at school.",
+   "a": "knew"
+  },
+  {
+   "id": "L04-e013",
+   "type": "choose",
+   "q": "He left home at nineteen and (has rented / rented) a small flat in Prague.",
+   "a": "rented"
+  },
+  {
+   "id": "L04-e014",
+   "type": "choose",
+   "q": "I (was waiting / waited) for the bus when I saw the accident.",
+   "a": "was waiting"
+  },
+  {
+   "id": "L04-e015",
+   "type": "choose",
+   "q": "What (were you doing / did you do) at eight o'clock last night? I called you twice.",
+   "a": "were you doing"
+  },
+  {
+   "id": "L04-e016",
+   "type": "choose",
+   "q": "As I (was driving / drove) to work, I suddenly remembered my sister's birthday.",
+   "a": "was driving"
+  },
+  {
+   "id": "L04-e017",
+   "type": "gap",
+   "q": "My grandad _____ (work) in a mine when he met my grandma.",
+   "a": "was working | worked"
+  },
+  {
+   "id": "L04-e018",
+   "type": "gap",
+   "q": "We _____ (move) to Olomouc in 2010.",
+   "a": "moved"
+  },
+  {
+   "id": "L04-e019",
+   "type": "gap",
+   "q": "I _____ (not / sleep) when you called – I was reading.",
+   "a": "wasn't sleeping | was not sleeping"
+  },
+  {
+   "id": "L04-e020",
+   "type": "gap",
+   "q": "While they _____ (live) in Spain, they started a family.",
+   "a": "were living"
+  },
+  {
+   "id": "L04-e021",
+   "type": "gap",
+   "q": "She _____ (break) her leg when she was skiing in the Alps.",
+   "a": "broke"
+  },
+  {
+   "id": "L04-e022",
+   "type": "gap",
+   "q": "What _____ (you / do) when the lights went out?",
+   "a": "were you doing"
+  },
+  {
+   "id": "L04-e023",
+   "type": "error",
+   "q": "When I was a child, I was living in a small village for ten years.",
+   "a": "When I was a child, I lived in a small village for ten years."
+  },
+  {
+   "id": "L04-e024",
+   "type": "error",
+   "q": "I was meeting my husband at a party in 2015.",
+   "a": "I met my husband at a party in 2015."
+  },
+  {
+   "id": "L04-e025",
+   "type": "error",
+   "q": "While I walked home, it started to snow.",
+   "a": "While I was walking home, it started to snow."
+  },
+  {
+   "id": "L04-e026",
+   "type": "error",
+   "q": "She was knowing the answer, but she didn't say anything.",
+   "a": "She knew the answer, but she didn't say anything."
+  },
+  {
+   "id": "L04-e027",
+   "type": "error",
+   "q": "What did you do when I called you last night?",
+   "a": "What were you doing when I called you last night?"
+  },
+  {
+   "id": "L04-e028",
+   "type": "error",
+   "q": "They were getting married in June and moved to Brno in July.",
+   "a": "They got married in June and moved to Brno in July."
+  },
+  {
+   "id": "L04-e029",
+   "type": "choose",
+   "q": "When we got to the station, the train (had already left / already leaves).",
+   "a": "had already left"
+  },
+  {
+   "id": "L04-e030",
+   "type": "choose",
+   "q": "By the time I was thirty, I (had lived / have lived) in four different countries.",
+   "a": "had lived"
+  },
+  {
+   "id": "L04-e031",
+   "type": "choose",
+   "q": "As soon as she (heard / had been hearing) the news, she phoned her mum.",
+   "a": "heard"
+  },
+  {
+   "id": "L04-e032",
+   "type": "choose",
+   "q": "I didn't recognise him because he (had changed / has changed) so much.",
+   "a": "had changed"
+  },
+  {
+   "id": "L04-e033",
+   "type": "choose",
+   "q": "She was nervous because she (had never flown / never flies) before.",
+   "a": "had never flown"
+  },
+  {
+   "id": "L04-e034",
+   "type": "choose",
+   "q": "By the time the ambulance arrived, the man (had woken up / wakes up).",
+   "a": "had woken up"
+  },
+  {
+   "id": "L04-e035",
+   "type": "gap",
+   "q": "We were hungry because we _____ (not / eat) all day.",
+   "a": "hadn't eaten | had not eaten"
+  },
+  {
+   "id": "L04-e036",
+   "type": "gap",
+   "q": "By the time I got home, my wife _____ (go) to bed.",
+   "a": "had gone | 'd gone"
+  },
+  {
+   "id": "L04-e037",
+   "type": "gap",
+   "q": "He was sad because his dog _____ (die) the week before.",
+   "a": "had died | 'd died"
+  },
+  {
+   "id": "L04-e038",
+   "type": "gap",
+   "q": "When I met Petra, she _____ (already / start) a family.",
+   "a": "had already started | 'd already started"
+  },
+  {
+   "id": "L04-e039",
+   "type": "gap",
+   "q": "I _____ (never / see) the sea before my first trip to Croatia.",
+   "a": "had never seen | 'd never seen"
+  },
+  {
+   "id": "L04-e040",
+   "type": "gap",
+   "q": "As soon as they _____ (finish) university, they got married.",
+   "a": "finished | had finished"
+  },
+  {
+   "id": "L04-e041",
+   "type": "choose",
+   "q": "I (was reading / read) a book when I heard a strange noise.",
+   "a": "was reading"
+  },
+  {
+   "id": "L04-e042",
+   "type": "choose",
+   "q": "They (bought / were buying) their first flat in 2012.",
+   "a": "bought"
+  },
+  {
+   "id": "L04-e043",
+   "type": "choose",
+   "q": "While we (were waiting / waited) for the bus, it started to rain.",
+   "a": "were waiting"
+  },
+  {
+   "id": "L04-e044",
+   "type": "choose",
+   "q": "By the time we arrived, everyone (had gone / goes) home.",
+   "a": "had gone"
+  },
+  {
+   "id": "L04-e045",
+   "type": "choose",
+   "q": "As soon as he (got / was getting) the job offer, he accepted it.",
+   "a": "got"
+  },
+  {
+   "id": "L04-e046",
+   "type": "choose",
+   "q": "She looked tired because she (hadn't slept / doesn't sleep) well.",
+   "a": "hadn't slept"
+  },
+  {
+   "id": "L04-e047",
+   "type": "choose",
+   "q": "After the divorce he moved abroad to make a fresh (start / beginning).",
+   "a": "start"
+  },
+  {
+   "id": "L04-e048",
+   "type": "choose",
+   "q": "Losing her job was a (turning / changing) point in her life.",
+   "a": "turning"
+  },
+  {
+   "id": "L04-e049",
+   "type": "choose",
+   "q": "In many countries you come of (age / adult) at eighteen.",
+   "a": "age"
+  },
+  {
+   "id": "L04-e050",
+   "type": "choose",
+   "q": "They want to start a (family / home) before they turn thirty.",
+   "a": "family"
+  },
+  {
+   "id": "L04-e051",
+   "type": "gap",
+   "q": "I _____ (cook) dinner when the guests arrived.",
+   "a": "was cooking"
+  },
+  {
+   "id": "L04-e052",
+   "type": "gap",
+   "q": "We _____ (meet) at university in 2004.",
+   "a": "met"
+  },
+  {
+   "id": "L04-e053",
+   "type": "gap",
+   "q": "By the time she was twenty, she _____ (live) in three countries.",
+   "a": "had lived | 'd lived"
+  },
+  {
+   "id": "L04-e054",
+   "type": "gap",
+   "q": "When I look _____ on my school days, I feel happy.",
+   "a": "back"
+  },
+  {
+   "id": "L04-e055",
+   "type": "gap",
+   "q": "It was a hard year, but now it's time to move _____.",
+   "a": "on"
+  },
+  {
+   "id": "L04-e056",
+   "type": "gap",
+   "q": "He went _____ a hard time after his divorce.",
+   "a": "through"
+  },
+  {
+   "id": "L04-e057",
+   "type": "gap",
+   "q": "She had a very strict _____ (bring up).",
+   "a": "upbringing"
+  },
+  {
+   "id": "L04-e058",
+   "type": "order",
+   "q": "was / I / when / reading / she / called",
+   "a": "I was reading when she called."
+  },
+  {
+   "id": "L04-e059",
+   "type": "order",
+   "q": "had / the / film / started / already",
+   "a": "The film had already started."
+  },
+  {
+   "id": "L04-e060",
+   "type": "order",
+   "q": "left / I / home / at / nineteen",
+   "a": "I left home at nineteen."
+  },
+  {
+   "id": "L04-e061",
+   "type": "order",
+   "q": "an / milestone / was / it / important",
+   "a": "It was an important milestone."
+  }
+ ]
+}
