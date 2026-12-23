@@ -179,8 +179,8 @@
  "note": "Po vygenerování každé lekce sem přidej záznam: week, date, topic, grammar, vocab_core (seznam), vocab_extension (seznam), notes_for_next (co navázat, co zopakovat).",
  "last_generated_week": 4,
  "generation_day": "čtvrtek",
- "next_generation_date": "2026-12-24",
- "schedule_note": "12. 11. 2026 se nic negeneruje. L1 = 12. 11., L2 = 19. 11., L3 = 26. 11. 2026. 3. 12. 2026 se na Karlovu žádost (2. 12.) negeneruje (skluz), L4 vznikne až 10. 12. 2026 a další lekce pak každý čtvrtek. Rozhoduje next_generation_date; datum lekce = den, kdy vznikne. 10. 12. 2026 se na Karlovu žádost (9. 12.) také negeneruje; L4 vznikne nejdřív 17. 12. 2026.",
+ "next_generation_date": "2027-01-07",
+ "schedule_note": "12. 11. 2026 se nic negeneruje. L1 = 12. 11., L2 = 19. 11., L3 = 26. 11. 2026. 3. 12. 2026 se na Karlovu žádost (2. 12.) negeneruje (skluz), L4 vznikne až 10. 12. 2026 a další lekce pak každý čtvrtek. Rozhoduje next_generation_date; datum lekce = den, kdy vznikne. 10. 12. 2026 se na Karlovu žádost (9. 12.) také negeneruje; L4 vznikne nejdřív 17. 12. 2026. L4 = 17. 12. 2026. Vánoce (Karel 23. 12.): 24. 12. ani 31. 12. 2026 se negeneruje, L5 Then and now vznikne 7. 1. 2027.",
  "level_policy": "Od lekce 2: opakovací část B1 (krátká, ~12 min), rozšiřující část a nová slovíčka B1+ až B2. Aplikace: zásoba B1+/B2 (C1 volitelně). Rozhodnutí Karla 13. 11. 2026.",
- "notes_for_next": "Lekce 5 (Then and now) – NOVÁ STRUKTURA (POSTUP krok 2): žádná tabulka slovíček na začátku, vocab_core = vocab_next z lekce 4, víc opakování B1 (used to, would, past simple), nově jen be / get used to a no longer / any more, na konci vocab_next ≤10 pro lekci 6. Další téma zásoby pack24 (ne rozhodování, komunikace, cestování). Pozor: 24. 12. je Štědrý den – pokud Karel neřekne jinak, generovat podle next_generation_date."
+ "notes_for_next": "Lekce 5 (Then and now) – NOVÁ STRUKTURA (POSTUP krok 2): žádná tabulka slovíček na začátku, vocab_core = vocab_next z lekce 4, víc opakování B1 (used to, would, past simple), nově jen be / get used to a no longer / any more, na konci vocab_next ≤10 pro lekci 6. Další téma zásoby pack24 (ne rozhodování, komunikace, cestování). Vánoční pauza: L5 vzniká až 7. 1. 2027 (Karel 23. 12.)."
 }
